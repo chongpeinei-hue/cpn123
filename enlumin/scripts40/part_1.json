@@ -1,0 +1,126 @@
+{
+  "brief": {
+    "part_number": 1,
+    "title": "The Light That Fell",
+    "logline": "The King sends a small light to Borneo; a jealous shadow knocks it from the sky, and it falls through every age of history before landing at Santubong.",
+    "civilization": "The wonders of the world rise and return to the earth; Petra survived the desert by catching water and passing it on.",
+    "psychology": "Bayang's first weapon is comparison and the light's first wound is disappointment; it heals by reframing: not little, but folded.",
+    "cycle_and_energy": "The fall is not lost: it becomes heat, the heat moves the river, the river carries the light home, and the crack becomes the opening.",
+    "morals": [
+      "Never measure your worth by your size.",
+      "What you are given is meant to flow through you."
+    ],
+    "key_scenes": [
+      "The King gives the Mandate",
+      "Bayang's storm",
+      "The fall past the wonders",
+      "The clerk in Bern writes E = mc²",
+      "The crack opens at Santubong"
+    ],
+    "key_line": "I'm not little. I'm folded."
+  },
+  "script": {
+    "part_number": 1,
+    "title": "The Light That Fell",
+    "hook": "A tiny spark in a basket crosses a sky full of stars, and a single gong sounds.",
+    "shots": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "visual": "Extreme close-up: a tiny gold spark glowing in a rattan basket. The hornbill's eye reflects the stars. Pull back to its silhouette crossing a night sky over Borneo, stars like spilled salt.",
+        "narration": "Long ago, the sky sent a light.",
+        "dialogue": [],
+        "on_screen_text": "",
+        "sound": "Slow wingbeats like a drum; one deep gong."
+      },
+      {
+        "start": 3.0,
+        "end": 8.0,
+        "visual": "Kayangan: palace of cloud and morning light. The King's vast face fills the sky; one finger touches the spark and it brightens.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "The King",
+            "line": "You can't create energy. You can't destroy it. Only choose what it becomes."
+          }
+        ],
+        "on_screen_text": "THE MANDATE",
+        "sound": "Low choir swell."
+      },
+      {
+        "start": 8.0,
+        "end": 14.0,
+        "visual": "A storm cloud turns purple. Bayang's face forms out of dusk, hair moving without wind, her mirror eyes reflecting the spark.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Bayang",
+            "line": "Little light. Do you know how small you are?"
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "Silk whisper; thunder building underneath."
+      },
+      {
+        "start": 14.0,
+        "end": 20.0,
+        "visual": "Lightning. The basket tips and the spark falls, streaking past the ages: a watchtower on the Great Wall, Petra's rose-red cliffs and cisterns, the roaring Colosseum, the white Taj Mahal, each lit for a heartbeat by the falling light.",
+        "narration": "It fell past every wonder ever built, and saw each one return to dust.",
+        "dialogue": [],
+        "on_screen_text": "",
+        "sound": "Wind roar; each wonder gets one echoing sound (a horn, a crowd, a bell)."
+      },
+      {
+        "start": 20.0,
+        "end": 27.0,
+        "visual": "Bern, 1905. A small window, a young clerk with untidy hair at a patent-office desk. The spark slows behind his shoulder as he writes E = mc² and the symbols glow.",
+        "narration": "Matter is energy, folded tight.",
+        "dialogue": [
+          {
+            "speaker": "Enlumin",
+            "line": "I'm not little. I'm folded."
+          }
+        ],
+        "on_screen_text": "E = mc²",
+        "sound": "Ticking clock; music lifts."
+      },
+      {
+        "start": 27.0,
+        "end": 34.0,
+        "visual": "The spark lands in a mountain stream with a hiss of steam. Heat ripples spread, the water stirs, and the current carries it past waving longhouse children and a floating market at golden hour, out to sea.",
+        "narration": "Its fall became heat. The heat moved the river. Nothing was lost.",
+        "dialogue": [],
+        "on_screen_text": "",
+        "sound": "Water, birds, distant market laughter."
+      },
+      {
+        "start": 34.0,
+        "end": 40.0,
+        "visual": "Santubong beach under the stars, the mountain shaped like a sleeping woman behind. The crack widens and a column of gold and violet light rises, lighting the sand like noon.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Enlumin",
+            "line": "The cracks are where I get out."
+          }
+        ],
+        "on_screen_text": "Understand the place. Understand yourself. Enlumin.",
+        "sound": "Full gong and strings resolve."
+      }
+    ],
+    "energy_moment": "Shot 6: the energy of the fall becomes heat, the heat moves the river, and the river carries the light home.",
+    "morals": [
+      "Never measure your worth by your size.",
+      "What you are given is meant to flow through you."
+    ],
+    "end_card": "Understand the place. Understand yourself. Enlumin.",
+    "caption": "It was told it was too small. It was only folded. Part 1 of Enlumin.",
+    "hashtags": [
+      "#Enlumin",
+      "#Santubong",
+      "#Sarawak",
+      "#Folklore",
+      "#NothingIsLost"
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "brief": {
+    "part_number": 6,
+    "title": "The Light Returns",
+    "logline": "The King comes down to turn his daughters to stone; Enlumin speaks for them, the sisters repair what they broke, the five phases relight the light, and the villages live in peace.",
+    "civilization": "The market is rebuilt with a crooked cloth woven by both villages' children; civilizations are built by people who repair.",
+    "psychology": "A witness's truth breaks the lie; a real apology names, owns and promises; justice moves from punishment to understanding.",
+    "cycle_and_energy": "Thread becomes fire, fire becomes ash, ash becomes rice: nothing created, nothing destroyed, only changed. The Mandate is kept.",
+    "morals": [
+      "The one who was hurt can be the one who heals.",
+      "What is repaired can be stronger than what was never broken.",
+      "What matters is what you turn your energy into."
+    ],
+    "key_scenes": [
+      "The King descends",
+      "Enlumin speaks",
+      "The memories",
+      "The apology",
+      "The five phases relight the light",
+      "The crooked cloth"
+    ],
+    "key_line": "You can stay. But you don't steer."
+  },
+  "script": {
+    "part_number": 6,
+    "title": "The Light Returns",
+    "hook": "The clouds roll back in total silence and a staircase of light comes down.",
+    "shots": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "visual": "Silence. The clouds roll back like a curtain and a staircase of light descends; the King's shadow covers the whole bay. Fishermen kneel in the mud.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "The King",
+            "line": "Daughters."
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "No sound, then one deep voice."
+      },
+      {
+        "start": 3.0,
+        "end": 8.0,
+        "visual": "The King raises a hand crackling with power. The sisters kneel side by side on the black rock, heads bowed, not blaming each other.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "The King",
+            "line": "For this, you will be stone."
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "Electric crackle, rising drone."
+      },
+      {
+        "start": 8.0,
+        "end": 14.0,
+        "visual": "In Grandfather Lin's hands, the porcelain bowl. Enlumin rises from it, faint and blue.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Enlumin",
+            "line": "Wait. I'm the one they hurt. Let me speak."
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "Drone cuts; a single chime."
+      },
+      {
+        "start": 14.0,
+        "end": 20.0,
+        "visual": "Enlumin's light projects memories across the sky: the sisters splashing, the grain of sunlight, the cloth woven for both villages.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Enlumin",
+            "line": "Energy can't be destroyed. Their love only twisted. It can turn back."
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "Sape melody from Part 2 returns."
+      },
+      {
+        "start": 20.0,
+        "end": 27.0,
+        "visual": "The sisters face each other and take each other's hands, Sejinjang's rough and rice-calloused.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Sejinjang",
+            "line": "I'm sorry. Next time, I'll ask you first."
+          },
+          {
+            "speaker": "Santubong",
+            "line": "And I'll ask before I defend."
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "Strings swell softly."
+      },
+      {
+        "start": 27.0,
+        "end": 34.0,
+        "visual": "Santubong twists the torn threads into a wick; it catches and Enlumin turns blue, violet, gold. Its ash falls into the drowned padi, and the rice lifts its heads under the spreading light.",
+        "narration": "Thread became fire. Fire became ash. Ash became rice. Nothing was lost.",
+        "dialogue": [],
+        "on_screen_text": "",
+        "sound": "Fire crackle, water, full choir."
+      },
+      {
+        "start": 34.0,
+        "end": 40.0,
+        "visual": "The rebuilt market at dusk, the crooked two-rivers cloth hanging between both banks. Dissolve to modern Kuching's lit waterfront and the mountain with its cleft. A small purple shadow sits beneath one lamp.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Enlumin",
+            "line": "You can stay. But you don't steer."
+          }
+        ],
+        "on_screen_text": "Understand the place. Understand yourself. Enlumin.",
+        "sound": "Gong; the series theme resolves."
+      }
+    ],
+    "energy_moment": "Shot 6: thread becomes fire, fire becomes ash, ash becomes rice. Nothing is created or destroyed, only changed.",
+    "morals": [
+      "The one who was hurt can be the one who heals.",
+      "What is repaired can be stronger than what was never broken.",
+      "What matters is what you turn your energy into."
+    ],
+    "end_card": "Understand the place. Understand yourself. Enlumin.",
+    "caption": "Nothing was lost. It only changed. The finale of Enlumin.",
+    "hashtags": [
+      "#Enlumin",
+      "#Santubong",
+      "#Kuching",
+      "#Sarawak",
+      "#NothingIsLost"
+    ]
+  }
+}

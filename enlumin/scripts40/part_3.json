@@ -1,0 +1,140 @@
+{
+  "brief": {
+    "part_number": 3,
+    "title": "The Storm",
+    "logline": "Bayang whispers to Serapi and to each sister alone; the sisters fight at the first shared market, the mountain splits, the islands form, and Enlumin is caught between them.",
+    "civilization": "Two years of trust between two villages are destroyed in one evening; civilizations crack from distrust within.",
+    "psychology": "Rumours work because they come privately and sympathetically; anger acts before thinking; the bystander who steps in gets hurt.",
+    "cycle_and_energy": "Anger is energy; Enlumin's light is not destroyed but distorted into thunder, wind and rain. The five phases turn destructive.",
+    "morals": [
+      "Before you believe what is said about someone, ask them.",
+      "Help bravely, but help safely."
+    ],
+    "key_scenes": [
+      "Bayang whispers to Serapi",
+      "Serapi asks for both",
+      "Two whispers, two lies",
+      "The face-off at the market",
+      "The antan and the belidak",
+      "Enlumin becomes the storm"
+    ],
+    "key_line": "She had not touched anyone. She had only whispered."
+  },
+  "script": {
+    "part_number": 3,
+    "title": "The Storm",
+    "hook": "Black screen. A whisper. Two mirror eyes open.",
+    "shots": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "visual": "Black screen. Bayang's mirror eyes open in the dark, reflecting a gold headcloth.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Bayang",
+            "line": "Why choose?"
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "Close, breathy whisper."
+      },
+      {
+        "start": 3.0,
+        "end": 8.0,
+        "visual": "Serapi on his hill veranda, a purple shimmer at his ear. Cut to the busy market: he spreads his arms before both sisters.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Serapi",
+            "line": "Marry me. Both of you."
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "Market noise cuts to silence."
+      },
+      {
+        "start": 8.0,
+        "end": 14.0,
+        "visual": "Split screen. Left: Sejinjang in a moonlit padi field. Right: Santubong at her loom. The same purple shimmer leans to each ear.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Bayang",
+            "line": "She laughs at your rice."
+          },
+          {
+            "speaker": "Bayang",
+            "line": "She mocks your weaving."
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "Frogs on the left, the loom's tak-tak on the right."
+      },
+      {
+        "start": 14.0,
+        "end": 20.0,
+        "visual": "Lanterns hang over the first shared market at the river mouth; children from both villages watch. The sisters stop three steps apart, eyes narrowed.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Sejinjang",
+            "line": "Rice is what animals eat?"
+          },
+          {
+            "speaker": "Santubong",
+            "line": "My weaving is a hobby?"
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "Heartbeat drum."
+      },
+      {
+        "start": 20.0,
+        "end": 27.0,
+        "visual": "Sejinjang swings the antan and strikes Santubong's cheek; the mountain behind her cracks and a cleft opens in its face. Santubong swings the belidak; a wall of sea smashes Sejinjang's crown, and the pieces fly out and land as islands.",
+        "narration": "The pestle split the mountain. The belidak scattered the islands.",
+        "dialogue": [],
+        "on_screen_text": "KERAK · SATANG · TALANG-TALANG · LAKIR",
+        "sound": "Wood crack, rock splitting, roaring sea."
+      },
+      {
+        "start": 27.0,
+        "end": 34.0,
+        "visual": "Enlumin streaks between them like a comet, then a white flash as both blows strike it at once.",
+        "narration": "The light tried to stop them.",
+        "dialogue": [
+          {
+            "speaker": "Enlumin",
+            "line": "Stop! You're sisters!"
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "A scream cut off by silence."
+      },
+      {
+        "start": 34.0,
+        "end": 40.0,
+        "visual": "Enlumin's light twists: thunder over both villages, gusts tearing off thatch and flipping boats, rain turning the river brown. In the clouds, Bayang laughs.",
+        "narration": "Light became thunder. Warmth became wind. Nothing was destroyed. Only twisted.",
+        "dialogue": [],
+        "on_screen_text": "Understand the place. Understand yourself. Enlumin.",
+        "sound": "Thunder, wind, rain; a low laugh."
+      }
+    ],
+    "energy_moment": "Shot 7: Enlumin's light is not destroyed but distorted into thunder, wind and rain, the same energy turned destructive.",
+    "morals": [
+      "Before you believe what is said about someone, ask them.",
+      "Help bravely, but help safely."
+    ],
+    "end_card": "Understand the place. Understand yourself. Enlumin.",
+    "caption": "She never touched anyone. She only whispered. Part 3 of Enlumin.",
+    "hashtags": [
+      "#Enlumin",
+      "#Santubong",
+      "#StopTheRumour",
+      "#Sarawak",
+      "#Folklore"
+    ]
+  }
+}

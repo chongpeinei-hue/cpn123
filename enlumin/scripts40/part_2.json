@@ -1,0 +1,145 @@
+{
+  "brief": {
+    "part_number": 2,
+    "title": "Two Princesses and a Light",
+    "logline": "Santubong and Sejinjang find the light, show it their task and their port, and dream of a future city, while a prince and a shadow arrive.",
+    "civilization": "Food, cloth, light and trust are the foundations of every civilization; the old Santubong port traded iron and porcelain, and the vision of Kuching shows what grows from trust.",
+    "psychology": "Play builds connection, purpose gives identity, and belonging protects; a warning sign appears when the sisters stop looking at each other.",
+    "cycle_and_energy": "Sunlight becomes rice, rice becomes a child's laughter; the five phases feed each other when in balance.",
+    "morals": [
+      "Small daily work carries great energy into other lives.",
+      "Every civilization begins with people choosing to trust each other."
+    ],
+    "key_scenes": [
+      "Splashing in the sea",
+      "Finding the light",
+      "The grain of sunlight",
+      "Grandfather Lin's five phases",
+      "Serapi arrives",
+      "The vision of Kuching"
+    ],
+    "key_line": "That's what I really pound. Sunshine."
+  },
+  "script": {
+    "part_number": 2,
+    "title": "Two Princesses and a Light",
+    "hook": "Two princesses explode out of clear green water, laughing.",
+    "shots": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "visual": "Slow motion: Santubong and Sejinjang splash in clear green shallows at sunrise; droplets catch the light, silver thread in Santubong's hair, rice grains on Sejinjang's bracelets.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Santubong",
+            "line": "You cheated!"
+          },
+          {
+            "speaker": "Sejinjang",
+            "line": "I won!"
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "Laughter, waves, bright kompang drums."
+      },
+      {
+        "start": 3.0,
+        "end": 8.0,
+        "visual": "They freeze. On the sand sits a small glow like a lost moon. Sejinjang wades over and cups it in her palm; it warms her face gold.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Enlumin",
+            "line": "Your father sent me. I fell."
+          },
+          {
+            "speaker": "Santubong",
+            "line": "You're the light!"
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "Drums drop to a soft hum."
+      },
+      {
+        "start": 8.0,
+        "end": 14.0,
+        "visual": "On a black rock, Sejinjang holds a single grain of rice up to the sun. Macro shot: the grain glows like a tiny sun.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Sejinjang",
+            "line": "This isn't rice. It's a season of sunlight, caught."
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "Gentle sape melody."
+      },
+      {
+        "start": 14.0,
+        "end": 20.0,
+        "visual": "The old Santubong port: junks with ribbed sails, porcelain packed in straw, smoke from the iron pits. Grandfather Lin draws yin and yang in the sand with a brush handle.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Grandfather Lin",
+            "line": "Water, wood, fire, earth, metal. Feed each other, and the world grows."
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "Market bustle, a clinking bowl."
+      },
+      {
+        "start": 20.0,
+        "end": 27.0,
+        "visual": "Prince Serapi rides in on a white horse, gold headcloth gleaming, and bows. As he rides away both sisters watch him go, side by side, not looking at each other. High above, a cloud has a purple tint.",
+        "narration": "Then came a prince. Both watched him go. Neither looked at her sister.",
+        "dialogue": [],
+        "on_screen_text": "",
+        "sound": "Music pauses on one uneasy note."
+      },
+      {
+        "start": 27.0,
+        "end": 34.0,
+        "visual": "Dusk at a bend in the river. Enlumin rises and its light projects a vision: Kuching's waterfront, the S-shaped bridge glittering, cat statues, a thousand lit windows.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Enlumin",
+            "line": "Food, cloth, light, and trust. Every city starts here."
+          }
+        ],
+        "on_screen_text": "KUCHING, one day",
+        "sound": "Sape swells; distant city murmur."
+      },
+      {
+        "start": 34.0,
+        "end": 40.0,
+        "visual": "The three of them on the dark riverbank under the first stars. Santubong puts her arm around her sister.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Santubong",
+            "line": "Then we'd better not break it."
+          }
+        ],
+        "on_screen_text": "Understand the place. Understand yourself. Enlumin.",
+        "sound": "Night insects; soft gong."
+      }
+    ],
+    "energy_moment": "Shot 3: a grain of rice holds a season of sunlight, energy that will pass into a child and become laughter.",
+    "morals": [
+      "Small daily work carries great energy into other lives.",
+      "Every civilization begins with people choosing to trust each other."
+    ],
+    "end_card": "Understand the place. Understand yourself. Enlumin.",
+    "caption": "Cloth, rice and light. That's a whole civilization. Part 2 of Enlumin.",
+    "hashtags": [
+      "#Enlumin",
+      "#Santubong",
+      "#Kuching",
+      "#Sarawak",
+      "#Folklore"
+    ]
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "brief": {
+    "part_number": 4,
+    "title": "The Cost",
+    "logline": "After the storm the sisters find Enlumin almost dark, see the flooded village and a frightened child, and Sejinjang admits she believed a voice she never checked.",
+    "civilization": "Conflict between the powerful lands on ordinary lives; a civilization's real wealth is in its homes.",
+    "psychology": "Impact matters as well as intention; conflict ripples outward; the CBT ABC model shows the storm began with an unchecked belief; guilt leads to repair where shame leads to hiding.",
+    "cycle_and_energy": "The storm's energy became flood and fear; the sisters' anger became guilt and shame. It cannot be destroyed, only redirected.",
+    "morals": [
+      "Our fights are never only ours.",
+      "Check the belief before it becomes the action."
+    ],
+    "key_scenes": [
+      "The grey morning",
+      "Enlumin in Sejinjang's hands",
+      "The flooded village and Dayang",
+      "The stone and the ripples",
+      "The four teacups"
+    ],
+    "key_line": "The stone thinks it only fell once."
+  },
+  "script": {
+    "part_number": 4,
+    "title": "The Cost",
+    "hook": "A child's sandal in the sand, and a rumble that will not stop.",
+    "shots": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "visual": "A flat grey sea. A child's sandal and a torn blue cloth half-buried in sand. A long rumble rolls across the sky.",
+        "narration": "The morning after.",
+        "dialogue": [],
+        "on_screen_text": "",
+        "sound": "One endless low rumble."
+      },
+      {
+        "start": 3.0,
+        "end": 8.0,
+        "visual": "Sejinjang kneels and cups Enlumin: a grey-blue flicker, a painful spark crackling across it.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Enlumin",
+            "line": "Is everyone all right?"
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "Faint electrical crackle."
+      },
+      {
+        "start": 8.0,
+        "end": 14.0,
+        "visual": "Santubong arrives, a bruise on her cheek the same shape as the cleft in the mountain behind her. She kneels and both hold the light between them.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Santubong",
+            "line": "I didn't mean to hurt it."
+          },
+          {
+            "speaker": "Sejinjang",
+            "line": "But we did."
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "Solo sape, very slow."
+      },
+      {
+        "start": 14.0,
+        "end": 20.0,
+        "visual": "The flooded kampung, dark at midday: upturned boats, ruined rice sacks. Dayang sits on half-drowned steps hugging her knees and looks at the flicker.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Dayang",
+            "line": "It's been dark since the storm. Is that our light?"
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "Dripping water; a dog whimpers."
+      },
+      {
+        "start": 20.0,
+        "end": 27.0,
+        "visual": "Grandfather Lin drops a stone into the river. Overhead shot: ripples spread to every boat, house and shore.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Grandfather Lin",
+            "line": "The stone thinks it only fell once. The ripples reach every shore."
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "A plop, then widening water tones."
+      },
+      {
+        "start": 27.0,
+        "end": 34.0,
+        "visual": "Lin's hut by oil lamp. Four teacups in a row. Lin taps the second cup.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Sejinjang",
+            "line": "I never heard her say it. I believed a voice."
+          }
+        ],
+        "on_screen_text": "EVENT · BELIEF · FEELING · ACTION",
+        "sound": "Tea pouring; lamp flicker."
+      },
+      {
+        "start": 34.0,
+        "end": 40.0,
+        "visual": "The sky rumbles again. Lin looks at both sisters as the lamp light steadies on their faces.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Grandfather Lin",
+            "line": "Your anger isn't gone. Choose what it becomes."
+          }
+        ],
+        "on_screen_text": "Seven days until the King comes. · Understand the place. Understand yourself. Enlumin.",
+        "sound": "Rumble fades into a single gong."
+      }
+    ],
+    "energy_moment": "Shots 4 and 7: the storm's energy became flood and darkness, and the sisters' anger is still energy that they must now redirect into repair.",
+    "morals": [
+      "Our fights are never only ours.",
+      "Check the belief before it becomes the action."
+    ],
+    "end_card": "Understand the place. Understand yourself. Enlumin.",
+    "caption": "You think you had one fight. The ripples reach every shore. Part 4 of Enlumin.",
+    "hashtags": [
+      "#Enlumin",
+      "#Santubong",
+      "#CheckTheBelief",
+      "#Sarawak",
+      "#Folklore"
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "brief": {
+    "part_number": 5,
+    "title": "Santubong's Side",
+    "logline": "Santubong tells her side, the sisters realise one voice lied to both, they confront Bayang on Satang, Serapi takes responsibility, and envy turns back into admiration.",
+    "civilization": "Jealousy has been present at the rise and fall of every civilization; the powerful who are never refused divide the people around them.",
+    "psychology": "Self-worth built on one thing makes us defensive; childhood labels shape us; externalising names the problem, not the person; envy can be turned back into admiration.",
+    "cycle_and_energy": "Jealousy is energy and cannot be destroyed, only transformed: envy into admiration, admiration into closeness. Every light holds a seed of shadow.",
+    "morals": [
+      "When something feels like an attack, ask if it is touching an old wound.",
+      "Name the problem, not the person.",
+      "Turn envy into admiration, and it loses its power."
+    ],
+    "key_scenes": [
+      "The torn cloth",
+      "The girl at the loom nobody watched",
+      "Same voice, two lies",
+      "Bayang on Satang",
+      "Serapi's confession",
+      "Envy becomes admiration"
+    ],
+    "key_line": "The problem was never you. It was jealousy."
+  },
+  "script": {
+    "part_number": 5,
+    "title": "Santubong's Side",
+    "hook": "A torn cloth on a broken loom, and a quiet confession.",
+    "shots": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "visual": "Dawn on the veranda: the two-rivers cloth torn down the middle on a broken loom, threads hanging like loose hair.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Santubong",
+            "line": "Nobody ever watched me weave."
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "Wind through loose threads."
+      },
+      {
+        "start": 3.0,
+        "end": 8.0,
+        "visual": "Flashback to Kayangan, warm and hazy: a crowd claps as young Sejinjang carries water jars on each hip; young Santubong sits alone with her thread.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Santubong",
+            "line": "So my cloth had to be perfect. It was my proof."
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "Distant clapping, a lone flute."
+      },
+      {
+        "start": 8.0,
+        "end": 14.0,
+        "visual": "Back on the veranda the sisters stare at each other and speak at the same moment.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Both sisters",
+            "line": "It said: I must have misheard."
+          },
+          {
+            "speaker": "Santubong",
+            "line": "Who told you?"
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "Music stops dead."
+      },
+      {
+        "start": 14.0,
+        "end": 20.0,
+        "visual": "A small boat reaches Satang, still steaming. Bayang sits on the highest rock, smaller in daylight; in her mirror eyes each sister sees herself.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Bayang",
+            "line": "I'm what you feel when you count what others have."
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "Gulls; a whisper under the wind."
+      },
+      {
+        "start": 20.0,
+        "end": 27.0,
+        "visual": "Serapi rows up, soaked, his gold headcloth ruined, and climbs onto the rocks without smiling.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Serapi",
+            "line": "I loved being wanted by you both. Not you. I'll go far away."
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "Oars, then silence."
+      },
+      {
+        "start": 27.0,
+        "end": 34.0,
+        "visual": "Sejinjang raises the antan at Bayang; Santubong catches her arm. They turn together to face the shadow.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Santubong",
+            "line": "The problem was never you. It was jealousy."
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "Rising strings."
+      },
+      {
+        "start": 34.0,
+        "end": 40.0,
+        "visual": "Close-up: the sisters' hands join. Above them Bayang thins from a cloud to a smudge to a thin purple wisp as the sun climbs.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Santubong",
+            "line": "I envied your strength. Underneath, it was admiration."
+          }
+        ],
+        "on_screen_text": "Understand the place. Understand yourself. Enlumin.",
+        "sound": "Gong and strings resolve."
+      }
+    ],
+    "energy_moment": "Shot 7: jealousy cannot be destroyed, so the sisters change its form; envy becomes admiration and Bayang shrinks as her energy drains into something else.",
+    "morals": [
+      "When something feels like an attack, ask if it is touching an old wound.",
+      "Name the problem, not the person.",
+      "Turn envy into admiration, and it loses its power."
+    ],
+    "end_card": "Understand the place. Understand yourself. Enlumin.",
+    "caption": "The problem was never her. It was the thing between them. Part 5 of Enlumin.",
+    "hashtags": [
+      "#Enlumin",
+      "#Santubong",
+      "#Sejinjang",
+      "#Sarawak",
+      "#Folklore"
+    ]
+  }
+}
