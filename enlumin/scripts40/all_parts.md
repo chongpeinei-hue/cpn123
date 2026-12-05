@@ -37,34 +37,34 @@
 
 # Part 2: Two Princesses and a Light
 
-**Status:** ready · **Length:** 40s of 40s · **Spoken words:** 62
+**Status:** ready · **Length:** 40s of 40s · **Spoken words:** 53
 
-**Hook:** Two princesses explode out of clear green water, laughing.
+**Hook:** A pillar of gold and violet light rises from a beach at night and wakes two sisters.
 
 | Time | Visual | Narration and dialogue | On screen | Sound |
 |---|---|---|---|---|
-| 0–3s | Slow motion: Santubong and Sejinjang splash in clear green shallows at sunrise; droplets catch the light, silver thread in Santubong's hair, rice grains on Sejinjang's bracelets. | **Santubong:** You cheated!<br>**Sejinjang:** I won! |  | Laughter, waves, bright kompang drums. |
-| 3–8s | They freeze. On the sand sits a small glow like a lost moon. Sejinjang wades over and cups it in her palm; it warms her face gold. | **Enlumin:** Your father sent me. I fell.<br>**Santubong:** You're the light! |  | Drums drop to a soft hum. |
-| 8–14s | On a black rock, Sejinjang holds a single grain of rice up to the sun. Macro shot: the grain glows like a tiny sun. | **Sejinjang:** This isn't rice. It's a season of sunlight, caught. |  | Gentle sape melody. |
-| 14–20s | The old Santubong port: junks with ribbed sails, porcelain packed in straw, smoke from the iron pits. Grandfather Lin draws yin and yang in the sand with a brush handle. | **Grandfather Lin:** Water, wood, fire, earth, metal. Feed each other, and the world grows. |  | Market bustle, a clinking bowl. |
-| 20–27s | Prince Serapi rides in on a white horse, gold headcloth gleaming, and bows. As he rides away both sisters watch him go, side by side, not looking at each other. High above, a cloud has a purple tint. | *VO:* Then came a prince. Both watched him go. Neither looked at her sister. |  | Music pauses on one uneasy note. |
-| 27–34s | Dusk at a bend in the river. Enlumin rises and its light projects a vision: Kuching's waterfront, the S-shaped bridge glittering, cat statues, a thousand lit windows. | **Enlumin:** Food, cloth, light, and trust. Every city starts here. | KUCHING, one day | Sape swells; distant city murmur. |
-| 34–40s | The three of them on the dark riverbank under the first stars. Santubong puts her arm around her sister. | **Santubong:** Then we'd better not break it. | Understand the place. Understand yourself. Enlumin. | Night insects; soft gong. |
+| 0–3s | Night. Gold and violet light floods through the gaps in a kampung house wall. Two sisters run onto the veranda in sleeping sarongs and see a column of light rising from the beach into the stars. | **Sejinjang:** Did you see that? |  | Crickets, then a soft rising chime. |
+| 3–8s | Morning. The sisters splash and laugh in the clear green sea, then freeze: on the sand sits a small glow like a lost moon. Sejinjang cups it in her palm. | **Enlumin:** Hello! I don't remember anything before the water. |  | Waves, laughter fading to a hum. |
+| 8–14s | On a black rock the light glows brighter and washes over both sisters' faces. Their eyes widen. | **Enlumin:** Keep the peace.<br>**Santubong:** Father's words. The Mandate. |  | A single deep gong. |
+| 14–20s | Flashback, hazy and golden: the cloud palace of Kayangan, the King on his sunrise throne, the two girls kneeling. Back on the rock, the sisters speak the third law together. | **Both sisters:** You can only choose what it becomes. | ENERGY IS NEVER CREATED OR DESTROYED | Choir swells under the voices. |
+| 20–27s | Sejinjang pulls Santubong into a hug so hard they nearly fall off the rock, laughing. Enlumin floats between two warm gold glows leaning toward each other. | **Sejinjang:** She doesn't remember Father, and she brought him back to us. |  | Bright kompang drums and laughter. |
+| 27–34s | Dusk at a bend in the river. Enlumin rises and her light shows a vision: a lit waterfront, an S-shaped bridge, cat statues, a thousand windows. | **Enlumin:** It isn't a memory. It's what this river could become. | KUCHING, one day | Sape swells; distant city murmur. |
+| 34–40s | The three on the dark riverbank under the first stars, Santubong's arm around her sister. High above, one cloud has a purple tint. | **Santubong:** Then we'd better not break it. | Understand the place. Understand yourself. Enlumin. | Night insects; soft gong with one uneasy note. |
 
 **End card:** Understand the place. Understand yourself. Enlumin.
 
-**Energy moment:** Shot 3: a grain of rice holds a season of sunlight, energy that will pass into a child and become laughter.
+**Energy moment:** Shots 4 and 6: the sisters recall the law that energy is only ever changed, and Enlumin sees the energy in the river that could one day become a city.
 
 ## Three contexts
-- **Civilization:** Food, cloth, light and trust are the foundations of every civilization; the old Santubong port traded iron and porcelain, and the vision of Kuching shows what grows from trust.
-- **Psychology:** Play builds connection, purpose gives identity, and belonging protects; a warning sign appears when the sisters stop looking at each other.
-- **Cycle and energy:** Sunlight becomes rice, rice becomes a child's laughter; the five phases feed each other when in balance.
+- **Civilization:** Food, cloth, light and trust are the foundations of every civilization; Enlumin sees what the river could become: a future city, Kuching.
+- **Psychology:** Busy with daily work, the sisters had drifted from why they do it; remembering a shared purpose together brings them closer. Here memory is a gift.
+- **Cycle and energy:** The Mandate's oldest law returns: energy is never created or destroyed, only changed. Enlumin sees the energy in a place the way you see rice in a seedling.
 
 ## Morals
-1. Small daily work carries great energy into other lives.
+1. Remembering why you do the work brings people together.
 2. Every civilization begins with people choosing to trust each other.
 
-**Caption:** Cloth, rice and light. That's a whole civilization. Part 2 of Enlumin.
+**Caption:** She remembered nothing, and she helped them remember everything. Part 2 of Enlumin.
 
 **Hashtags:** #Enlumin #Santubong #Kuching #Sarawak #Folklore
 
@@ -72,7 +72,7 @@
 
 # Part 3: The Storm
 
-**Status:** ready · **Length:** 40s of 40s · **Spoken words:** 56
+**Status:** ready · **Length:** 40s of 40s · **Spoken words:** 61
 
 **Hook:** Black screen. A whisper. Two mirror eyes open.
 
@@ -80,10 +80,10 @@
 |---|---|---|---|---|
 | 0–3s | Black screen. Bayang's mirror eyes open in the dark, reflecting a gold headcloth. | **Bayang:** Why choose? |  | Close, breathy whisper. |
 | 3–8s | Serapi on his hill veranda, a purple shimmer at his ear. Cut to the busy market: he spreads his arms before both sisters. | **Serapi:** Marry me. Both of you. |  | Market noise cuts to silence. |
-| 8–14s | Split screen. Left: Sejinjang in a moonlit padi field. Right: Santubong at her loom. The same purple shimmer leans to each ear. | **Bayang:** She laughs at your rice.<br>**Bayang:** She mocks your weaving. |  | Frogs on the left, the loom's tak-tak on the right. |
+| 8–14s | Split screen. Left: Sejinjang in a moonlit padi field. Right: Santubong at her loom. The same purple shimmer leans to each ear. | **Bayang:** Remember the copper coins? She laughs at your rice.<br>**Bayang:** Remember? Nobody watched you weave. |  | Frogs on the left, the loom's tak-tak on the right. |
 | 14–20s | Lanterns hang over the first shared market at the river mouth; children from both villages watch. The sisters stop three steps apart, eyes narrowed. | **Sejinjang:** Rice is what animals eat?<br>**Santubong:** My weaving is a hobby? |  | Heartbeat drum. |
 | 20–27s | Sejinjang swings the antan and strikes Santubong's cheek; the mountain behind her cracks and a cleft opens in its face. Santubong swings the belidak; a wall of sea smashes Sejinjang's crown, and the pieces fly out and land as islands. | *VO:* The pestle split the mountain. The belidak scattered the islands. | KERAK · SATANG · TALANG-TALANG · LAKIR | Wood crack, rock splitting, roaring sea. |
-| 27–34s | Enlumin streaks between them like a comet, then a white flash as both blows strike it at once. | *VO:* The light tried to stop them.<br>**Enlumin:** Stop! You're sisters! |  | A scream cut off by silence. |
+| 27–34s | Enlumin streaks between them like a comet. She does not know who started it; she only sees two lights she loves. A white flash as both blows strike her at once. | *VO:* The light tried to stop them.<br>**Enlumin:** Stop! You're sisters! |  | A scream cut off by silence. |
 | 34–40s | Enlumin's light twists: thunder over both villages, gusts tearing off thatch and flipping boats, rain turning the river brown. In the clouds, Bayang laughs. | *VO:* Light became thunder. Warmth became wind. Nothing was destroyed. Only twisted. | Understand the place. Understand yourself. Enlumin. | Thunder, wind, rain; a low laugh. |
 
 **End card:** Understand the place. Understand yourself. Enlumin.
@@ -107,15 +107,15 @@
 
 # Part 4: The Cost
 
-**Status:** ready · **Length:** 40s of 40s · **Spoken words:** 56
+**Status:** ready · **Length:** 40s of 40s · **Spoken words:** 65
 
 **Hook:** A child's sandal in the sand, and a rumble that will not stop.
 
 | Time | Visual | Narration and dialogue | On screen | Sound |
 |---|---|---|---|---|
 | 0–3s | A flat grey sea. A child's sandal and a torn blue cloth half-buried in sand. A long rumble rolls across the sky. | *VO:* The morning after. |  | One endless low rumble. |
-| 3–8s | Sejinjang kneels and cups Enlumin: a grey-blue flicker, a painful spark crackling across it. | **Enlumin:** Is everyone all right? |  | Faint electrical crackle. |
-| 8–14s | Santubong arrives, a bruise on her cheek the same shape as the cleft in the mountain behind her. She kneels and both hold the light between them. | **Santubong:** I didn't mean to hurt it.<br>**Sejinjang:** But we did. |  | Solo sape, very slow. |
+| 3–8s | Sejinjang kneels and cups Enlumin: a grey-blue flicker, a painful spark crackling across her. | **Enlumin:** Who are you? Did something happen to me? |  | Faint electrical crackle. |
+| 8–14s | Santubong arrives, a bruise on her cheek the same shape as the cleft in the mountain behind her. She kneels and both hold the light between them. They could stay silent; she would never know. | **Sejinjang:** We hurt you.<br>**Santubong:** I didn't mean to.<br>**Enlumin:** I don't remember. But I believe you. |  | Solo sape, very slow. |
 | 14–20s | The flooded kampung, dark at midday: upturned boats, ruined rice sacks. Dayang sits on half-drowned steps hugging her knees and looks at the flicker. | **Dayang:** It's been dark since the storm. Is that our light? |  | Dripping water; a dog whimpers. |
 | 20–27s | Grandfather Lin drops a stone into the river. Overhead shot: ripples spread to every boat, house and shore. | **Grandfather Lin:** The stone thinks it only fell once. The ripples reach every shore. |  | A plop, then widening water tones. |
 | 27–34s | Lin's hut by oil lamp. Four teacups in a row. Lin taps the second cup. | **Sejinjang:** I never heard her say it. I believed a voice. | EVENT · BELIEF · FEELING · ACTION | Tea pouring; lamp flicker. |
@@ -142,7 +142,7 @@
 
 # Part 5: Santubong's Side
 
-**Status:** ready · **Length:** 40s of 40s · **Spoken words:** 64
+**Status:** ready · **Length:** 40s of 40s · **Spoken words:** 66
 
 **Hook:** A torn cloth on a broken loom, and a quiet confession.
 
@@ -151,7 +151,7 @@
 | 0–3s | Dawn on the veranda: the two-rivers cloth torn down the middle on a broken loom, threads hanging like loose hair. | **Santubong:** Nobody ever watched me weave. |  | Wind through loose threads. |
 | 3–8s | Flashback to Kayangan, warm and hazy: a crowd claps as young Sejinjang carries water jars on each hip; young Santubong sits alone with her thread. | **Santubong:** So my cloth had to be perfect. It was my proof. |  | Distant clapping, a lone flute. |
 | 8–14s | Back on the veranda the sisters stare at each other and speak at the same moment. | **Both sisters:** It said: I must have misheard.<br>**Santubong:** Who told you? |  | Music stops dead. |
-| 14–20s | A small boat reaches Satang, still steaming. Bayang sits on the highest rock, smaller in daylight; in her mirror eyes each sister sees herself. | **Bayang:** I'm what you feel when you count what others have. |  | Gulls; a whisper under the wind. |
+| 14–20s | A small boat reaches Satang, still steaming. Bayang sits on the highest rock, smaller in daylight; in her mirror eyes each sister sees herself. | **Bayang:** I live in memory. The light has none. I can't touch her. |  | Gulls; a whisper under the wind. |
 | 20–27s | Serapi rows up, soaked, his gold headcloth ruined, and climbs onto the rocks without smiling. | **Serapi:** I loved being wanted by you both. Not you. I'll go far away. |  | Oars, then silence. |
 | 27–34s | Sejinjang raises the antan at Bayang; Santubong catches her arm. They turn together to face the shadow. | **Santubong:** The problem was never you. It was jealousy. |  | Rising strings. |
 | 34–40s | Close-up: the sisters' hands join. Above them Bayang thins from a cloud to a smudge to a thin purple wisp as the sun climbs. | **Santubong:** I envied your strength. Underneath, it was admiration. | Understand the place. Understand yourself. Enlumin. | Gong and strings resolve. |
@@ -178,7 +178,7 @@
 
 # Part 6: The Light Returns
 
-**Status:** ready · **Length:** 40s of 40s · **Spoken words:** 61
+**Status:** ready · **Length:** 40s of 40s · **Spoken words:** 62
 
 **Hook:** The clouds roll back in total silence and a staircase of light comes down.
 
@@ -186,9 +186,9 @@
 |---|---|---|---|---|
 | 0–3s | Silence. The clouds roll back like a curtain and a staircase of light descends; the King's shadow covers the whole bay. Fishermen kneel in the mud. | **The King:** Daughters. |  | No sound, then one deep voice. |
 | 3–8s | The King raises a hand crackling with power. The sisters kneel side by side on the black rock, heads bowed, not blaming each other. | **The King:** For this, you will be stone. |  | Electric crackle, rising drone. |
-| 8–14s | In Grandfather Lin's hands, the porcelain bowl. Enlumin rises from it, faint and blue. | **Enlumin:** Wait. I'm the one they hurt. Let me speak. |  | Drone cuts; a single chime. |
-| 14–20s | Enlumin's light projects memories across the sky: the sisters splashing, the grain of sunlight, the cloth woven for both villages. | **Enlumin:** Energy can't be destroyed. Their love only twisted. It can turn back. |  | Sape melody from Part 2 returns. |
-| 20–27s | The sisters face each other and take each other's hands, Sejinjang's rough and rice-calloused. | **Sejinjang:** I'm sorry. Next time, I'll ask you first.<br>**Santubong:** And I'll ask before I defend. |  | Strings swell softly. |
+| 8–14s | In Grandfather Lin's hands, the porcelain bowl. Enlumin rises from it, faint and blue. | **Enlumin:** I can't tell you about yesterday. But I can see now. |  | Drone cuts; a single chime. |
+| 14–20s | Enlumin's light passes through the kneeling sisters like sun through water. Inside each, under the shame, a warm gold glow, the two glows reaching for each other. | **Enlumin:** Their love is still there. Energy can't be destroyed. |  | Sape melody from Part 2 returns. |
+| 20–27s | Dayang steps out from behind her mother and looks up at the giant King. Then the sisters take each other's hands. | **Dayang:** I remember. They mended our village all week.<br>**Sejinjang:** I'm sorry. Next time, I'll ask you first. |  | Strings swell softly. |
 | 27–34s | Santubong twists the torn threads into a wick; it catches and Enlumin turns blue, violet, gold. Its ash falls into the drowned padi, and the rice lifts its heads under the spreading light. | *VO:* Thread became fire. Fire became ash. Ash became rice. Nothing was lost. |  | Fire crackle, water, full choir. |
 | 34–40s | The rebuilt market at dusk, the crooked two-rivers cloth hanging between both banks. Dissolve to modern Kuching's lit waterfront and the mountain with its cleft. A small purple shadow sits beneath one lamp. | **Enlumin:** You can stay. But you don't steer. | Understand the place. Understand yourself. Enlumin. | Gong; the series theme resolves. |
 
@@ -198,12 +198,12 @@
 
 ## Three contexts
 - **Civilization:** The market is rebuilt with a crooked cloth woven by both villages' children; civilizations are built by people who repair.
-- **Psychology:** A witness's truth breaks the lie; a real apology names, owns and promises; justice moves from punishment to understanding.
+- **Psychology:** Seeing people as they are now, without grudges, reveals what anger hides; the community remembers repair as well as harm; justice moves from punishment to understanding.
 - **Cycle and energy:** Thread becomes fire, fire becomes ash, ash becomes rice: nothing created, nothing destroyed, only changed. The Mandate is kept.
 
 ## Morals
-1. The one who was hurt can be the one who heals.
-2. What is repaired can be stronger than what was never broken.
+1. Look at people as they are now, not only as you remember them.
+2. Let people be remembered for how they mended, not only for how they broke.
 3. What matters is what you turn your energy into.
 
 **Caption:** Nothing was lost. It only changed. The finale of Enlumin.

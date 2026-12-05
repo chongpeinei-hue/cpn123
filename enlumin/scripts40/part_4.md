@@ -1,14 +1,14 @@
 # Part 4: The Cost
 
-**Status:** ready · **Length:** 40s of 40s · **Spoken words:** 56
+**Status:** ready · **Length:** 40s of 40s · **Spoken words:** 65
 
 **Hook:** A child's sandal in the sand, and a rumble that will not stop.
 
 | Time | Visual | Narration and dialogue | On screen | Sound |
 |---|---|---|---|---|
 | 0–3s | A flat grey sea. A child's sandal and a torn blue cloth half-buried in sand. A long rumble rolls across the sky. | *VO:* The morning after. |  | One endless low rumble. |
-| 3–8s | Sejinjang kneels and cups Enlumin: a grey-blue flicker, a painful spark crackling across it. | **Enlumin:** Is everyone all right? |  | Faint electrical crackle. |
-| 8–14s | Santubong arrives, a bruise on her cheek the same shape as the cleft in the mountain behind her. She kneels and both hold the light between them. | **Santubong:** I didn't mean to hurt it.<br>**Sejinjang:** But we did. |  | Solo sape, very slow. |
+| 3–8s | Sejinjang kneels and cups Enlumin: a grey-blue flicker, a painful spark crackling across her. | **Enlumin:** Who are you? Did something happen to me? |  | Faint electrical crackle. |
+| 8–14s | Santubong arrives, a bruise on her cheek the same shape as the cleft in the mountain behind her. She kneels and both hold the light between them. They could stay silent; she would never know. | **Sejinjang:** We hurt you.<br>**Santubong:** I didn't mean to.<br>**Enlumin:** I don't remember. But I believe you. |  | Solo sape, very slow. |
 | 14–20s | The flooded kampung, dark at midday: upturned boats, ruined rice sacks. Dayang sits on half-drowned steps hugging her knees and looks at the flicker. | **Dayang:** It's been dark since the storm. Is that our light? |  | Dripping water; a dog whimpers. |
 | 20–27s | Grandfather Lin drops a stone into the river. Overhead shot: ripples spread to every boat, house and shore. | **Grandfather Lin:** The stone thinks it only fell once. The ripples reach every shore. |  | A plop, then widening water tones. |
 | 27–34s | Lin's hut by oil lamp. Four teacups in a row. Lin taps the second cup. | **Sejinjang:** I never heard her say it. I believed a voice. | EVENT · BELIEF · FEELING · ACTION | Tea pouring; lamp flicker. |

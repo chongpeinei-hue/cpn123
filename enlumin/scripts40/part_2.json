@@ -2,111 +2,111 @@
   "brief": {
     "part_number": 2,
     "title": "Two Princesses and a Light",
-    "logline": "Santubong and Sejinjang find the light, show it their task and their port, and dream of a future city, while a prince and a shadow arrive.",
-    "civilization": "Food, cloth, light and trust are the foundations of every civilization; the old Santubong port traded iron and porcelain, and the vision of Kuching shows what grows from trust.",
-    "psychology": "Play builds connection, purpose gives identity, and belonging protects; a warning sign appears when the sisters stop looking at each other.",
-    "cycle_and_energy": "Sunlight becomes rice, rice becomes a child's laughter; the five phases feed each other when in balance.",
+    "logline": "The sisters see a light born on the beach; the innocent Enlumin, who remembers nothing, makes them recall their father's Mandate, and they grow closer than ever.",
+    "civilization": "Food, cloth, light and trust are the foundations of every civilization; Enlumin sees what the river could become: a future city, Kuching.",
+    "psychology": "Busy with daily work, the sisters had drifted from why they do it; remembering a shared purpose together brings them closer. Here memory is a gift.",
+    "cycle_and_energy": "The Mandate's oldest law returns: energy is never created or destroyed, only changed. Enlumin sees the energy in a place the way you see rice in a seedling.",
     "morals": [
-      "Small daily work carries great energy into other lives.",
+      "Remembering why you do the work brings people together.",
       "Every civilization begins with people choosing to trust each other."
     ],
     "key_scenes": [
-      "Splashing in the sea",
-      "Finding the light",
-      "The grain of sunlight",
-      "Grandfather Lin's five phases",
-      "Serapi arrives",
+      "A pillar of light in the night",
+      "Playing in the sea",
+      "Enlumin remembers nothing",
+      "The sisters recall the Mandate",
       "The vision of Kuching"
     ],
-    "key_line": "That's what I really pound. Sunshine."
+    "key_line": "She doesn't remember Father at all. And she brought him back to us."
   },
   "script": {
     "part_number": 2,
     "title": "Two Princesses and a Light",
-    "hook": "Two princesses explode out of clear green water, laughing.",
+    "hook": "A pillar of gold and violet light rises from a beach at night and wakes two sisters.",
     "shots": [
       {
         "start": 0.0,
         "end": 3.0,
-        "visual": "Slow motion: Santubong and Sejinjang splash in clear green shallows at sunrise; droplets catch the light, silver thread in Santubong's hair, rice grains on Sejinjang's bracelets.",
+        "visual": "Night. Gold and violet light floods through the gaps in a kampung house wall. Two sisters run onto the veranda in sleeping sarongs and see a column of light rising from the beach into the stars.",
         "narration": "",
         "dialogue": [
           {
-            "speaker": "Santubong",
-            "line": "You cheated!"
-          },
-          {
             "speaker": "Sejinjang",
-            "line": "I won!"
+            "line": "Did you see that?"
           }
         ],
         "on_screen_text": "",
-        "sound": "Laughter, waves, bright kompang drums."
+        "sound": "Crickets, then a soft rising chime."
       },
       {
         "start": 3.0,
         "end": 8.0,
-        "visual": "They freeze. On the sand sits a small glow like a lost moon. Sejinjang wades over and cups it in her palm; it warms her face gold.",
+        "visual": "Morning. The sisters splash and laugh in the clear green sea, then freeze: on the sand sits a small glow like a lost moon. Sejinjang cups it in her palm.",
         "narration": "",
         "dialogue": [
           {
             "speaker": "Enlumin",
-            "line": "Your father sent me. I fell."
-          },
-          {
-            "speaker": "Santubong",
-            "line": "You're the light!"
+            "line": "Hello! I don't remember anything before the water."
           }
         ],
         "on_screen_text": "",
-        "sound": "Drums drop to a soft hum."
+        "sound": "Waves, laughter fading to a hum."
       },
       {
         "start": 8.0,
         "end": 14.0,
-        "visual": "On a black rock, Sejinjang holds a single grain of rice up to the sun. Macro shot: the grain glows like a tiny sun.",
-        "narration": "",
-        "dialogue": [
-          {
-            "speaker": "Sejinjang",
-            "line": "This isn't rice. It's a season of sunlight, caught."
-          }
-        ],
-        "on_screen_text": "",
-        "sound": "Gentle sape melody."
-      },
-      {
-        "start": 14.0,
-        "end": 20.0,
-        "visual": "The old Santubong port: junks with ribbed sails, porcelain packed in straw, smoke from the iron pits. Grandfather Lin draws yin and yang in the sand with a brush handle.",
-        "narration": "",
-        "dialogue": [
-          {
-            "speaker": "Grandfather Lin",
-            "line": "Water, wood, fire, earth, metal. Feed each other, and the world grows."
-          }
-        ],
-        "on_screen_text": "",
-        "sound": "Market bustle, a clinking bowl."
-      },
-      {
-        "start": 20.0,
-        "end": 27.0,
-        "visual": "Prince Serapi rides in on a white horse, gold headcloth gleaming, and bows. As he rides away both sisters watch him go, side by side, not looking at each other. High above, a cloud has a purple tint.",
-        "narration": "Then came a prince. Both watched him go. Neither looked at her sister.",
-        "dialogue": [],
-        "on_screen_text": "",
-        "sound": "Music pauses on one uneasy note."
-      },
-      {
-        "start": 27.0,
-        "end": 34.0,
-        "visual": "Dusk at a bend in the river. Enlumin rises and its light projects a vision: Kuching's waterfront, the S-shaped bridge glittering, cat statues, a thousand lit windows.",
+        "visual": "On a black rock the light glows brighter and washes over both sisters' faces. Their eyes widen.",
         "narration": "",
         "dialogue": [
           {
             "speaker": "Enlumin",
-            "line": "Food, cloth, light, and trust. Every city starts here."
+            "line": "Keep the peace."
+          },
+          {
+            "speaker": "Santubong",
+            "line": "Father's words. The Mandate."
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "A single deep gong."
+      },
+      {
+        "start": 14.0,
+        "end": 20.0,
+        "visual": "Flashback, hazy and golden: the cloud palace of Kayangan, the King on his sunrise throne, the two girls kneeling. Back on the rock, the sisters speak the third law together.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Both sisters",
+            "line": "You can only choose what it becomes."
+          }
+        ],
+        "on_screen_text": "ENERGY IS NEVER CREATED OR DESTROYED",
+        "sound": "Choir swells under the voices."
+      },
+      {
+        "start": 20.0,
+        "end": 27.0,
+        "visual": "Sejinjang pulls Santubong into a hug so hard they nearly fall off the rock, laughing. Enlumin floats between two warm gold glows leaning toward each other.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Sejinjang",
+            "line": "She doesn't remember Father, and she brought him back to us."
+          }
+        ],
+        "on_screen_text": "",
+        "sound": "Bright kompang drums and laughter."
+      },
+      {
+        "start": 27.0,
+        "end": 34.0,
+        "visual": "Dusk at a bend in the river. Enlumin rises and her light shows a vision: a lit waterfront, an S-shaped bridge, cat statues, a thousand windows.",
+        "narration": "",
+        "dialogue": [
+          {
+            "speaker": "Enlumin",
+            "line": "It isn't a memory. It's what this river could become."
           }
         ],
         "on_screen_text": "KUCHING, one day",
@@ -115,7 +115,7 @@
       {
         "start": 34.0,
         "end": 40.0,
-        "visual": "The three of them on the dark riverbank under the first stars. Santubong puts her arm around her sister.",
+        "visual": "The three on the dark riverbank under the first stars, Santubong's arm around her sister. High above, one cloud has a purple tint.",
         "narration": "",
         "dialogue": [
           {
@@ -124,16 +124,16 @@
           }
         ],
         "on_screen_text": "Understand the place. Understand yourself. Enlumin.",
-        "sound": "Night insects; soft gong."
+        "sound": "Night insects; soft gong with one uneasy note."
       }
     ],
-    "energy_moment": "Shot 3: a grain of rice holds a season of sunlight, energy that will pass into a child and become laughter.",
+    "energy_moment": "Shots 4 and 6: the sisters recall the law that energy is only ever changed, and Enlumin sees the energy in the river that could one day become a city.",
     "morals": [
-      "Small daily work carries great energy into other lives.",
+      "Remembering why you do the work brings people together.",
       "Every civilization begins with people choosing to trust each other."
     ],
     "end_card": "Understand the place. Understand yourself. Enlumin.",
-    "caption": "Cloth, rice and light. That's a whole civilization. Part 2 of Enlumin.",
+    "caption": "She remembered nothing, and she helped them remember everything. Part 2 of Enlumin.",
     "hashtags": [
       "#Enlumin",
       "#Santubong",

@@ -36,12 +36,12 @@
       {
         "start": 3.0,
         "end": 8.0,
-        "visual": "Sejinjang kneels and cups Enlumin: a grey-blue flicker, a painful spark crackling across it.",
+        "visual": "Sejinjang kneels and cups Enlumin: a grey-blue flicker, a painful spark crackling across her.",
         "narration": "",
         "dialogue": [
           {
             "speaker": "Enlumin",
-            "line": "Is everyone all right?"
+            "line": "Who are you? Did something happen to me?"
           }
         ],
         "on_screen_text": "",
@@ -50,16 +50,20 @@
       {
         "start": 8.0,
         "end": 14.0,
-        "visual": "Santubong arrives, a bruise on her cheek the same shape as the cleft in the mountain behind her. She kneels and both hold the light between them.",
+        "visual": "Santubong arrives, a bruise on her cheek the same shape as the cleft in the mountain behind her. She kneels and both hold the light between them. They could stay silent; she would never know.",
         "narration": "",
         "dialogue": [
           {
-            "speaker": "Santubong",
-            "line": "I didn't mean to hurt it."
+            "speaker": "Sejinjang",
+            "line": "We hurt you."
           },
           {
-            "speaker": "Sejinjang",
-            "line": "But we did."
+            "speaker": "Santubong",
+            "line": "I didn't mean to."
+          },
+          {
+            "speaker": "Enlumin",
+            "line": "I don't remember. But I believe you."
           }
         ],
         "on_screen_text": "",

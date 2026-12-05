@@ -1,32 +1,32 @@
 # Part 2: Two Princesses and a Light
 
-**Status:** ready · **Length:** 40s of 40s · **Spoken words:** 62
+**Status:** ready · **Length:** 40s of 40s · **Spoken words:** 53
 
-**Hook:** Two princesses explode out of clear green water, laughing.
+**Hook:** A pillar of gold and violet light rises from a beach at night and wakes two sisters.
 
 | Time | Visual | Narration and dialogue | On screen | Sound |
 |---|---|---|---|---|
-| 0–3s | Slow motion: Santubong and Sejinjang splash in clear green shallows at sunrise; droplets catch the light, silver thread in Santubong's hair, rice grains on Sejinjang's bracelets. | **Santubong:** You cheated!<br>**Sejinjang:** I won! |  | Laughter, waves, bright kompang drums. |
-| 3–8s | They freeze. On the sand sits a small glow like a lost moon. Sejinjang wades over and cups it in her palm; it warms her face gold. | **Enlumin:** Your father sent me. I fell.<br>**Santubong:** You're the light! |  | Drums drop to a soft hum. |
-| 8–14s | On a black rock, Sejinjang holds a single grain of rice up to the sun. Macro shot: the grain glows like a tiny sun. | **Sejinjang:** This isn't rice. It's a season of sunlight, caught. |  | Gentle sape melody. |
-| 14–20s | The old Santubong port: junks with ribbed sails, porcelain packed in straw, smoke from the iron pits. Grandfather Lin draws yin and yang in the sand with a brush handle. | **Grandfather Lin:** Water, wood, fire, earth, metal. Feed each other, and the world grows. |  | Market bustle, a clinking bowl. |
-| 20–27s | Prince Serapi rides in on a white horse, gold headcloth gleaming, and bows. As he rides away both sisters watch him go, side by side, not looking at each other. High above, a cloud has a purple tint. | *VO:* Then came a prince. Both watched him go. Neither looked at her sister. |  | Music pauses on one uneasy note. |
-| 27–34s | Dusk at a bend in the river. Enlumin rises and its light projects a vision: Kuching's waterfront, the S-shaped bridge glittering, cat statues, a thousand lit windows. | **Enlumin:** Food, cloth, light, and trust. Every city starts here. | KUCHING, one day | Sape swells; distant city murmur. |
-| 34–40s | The three of them on the dark riverbank under the first stars. Santubong puts her arm around her sister. | **Santubong:** Then we'd better not break it. | Understand the place. Understand yourself. Enlumin. | Night insects; soft gong. |
+| 0–3s | Night. Gold and violet light floods through the gaps in a kampung house wall. Two sisters run onto the veranda in sleeping sarongs and see a column of light rising from the beach into the stars. | **Sejinjang:** Did you see that? |  | Crickets, then a soft rising chime. |
+| 3–8s | Morning. The sisters splash and laugh in the clear green sea, then freeze: on the sand sits a small glow like a lost moon. Sejinjang cups it in her palm. | **Enlumin:** Hello! I don't remember anything before the water. |  | Waves, laughter fading to a hum. |
+| 8–14s | On a black rock the light glows brighter and washes over both sisters' faces. Their eyes widen. | **Enlumin:** Keep the peace.<br>**Santubong:** Father's words. The Mandate. |  | A single deep gong. |
+| 14–20s | Flashback, hazy and golden: the cloud palace of Kayangan, the King on his sunrise throne, the two girls kneeling. Back on the rock, the sisters speak the third law together. | **Both sisters:** You can only choose what it becomes. | ENERGY IS NEVER CREATED OR DESTROYED | Choir swells under the voices. |
+| 20–27s | Sejinjang pulls Santubong into a hug so hard they nearly fall off the rock, laughing. Enlumin floats between two warm gold glows leaning toward each other. | **Sejinjang:** She doesn't remember Father, and she brought him back to us. |  | Bright kompang drums and laughter. |
+| 27–34s | Dusk at a bend in the river. Enlumin rises and her light shows a vision: a lit waterfront, an S-shaped bridge, cat statues, a thousand windows. | **Enlumin:** It isn't a memory. It's what this river could become. | KUCHING, one day | Sape swells; distant city murmur. |
+| 34–40s | The three on the dark riverbank under the first stars, Santubong's arm around her sister. High above, one cloud has a purple tint. | **Santubong:** Then we'd better not break it. | Understand the place. Understand yourself. Enlumin. | Night insects; soft gong with one uneasy note. |
 
 **End card:** Understand the place. Understand yourself. Enlumin.
 
-**Energy moment:** Shot 3: a grain of rice holds a season of sunlight, energy that will pass into a child and become laughter.
+**Energy moment:** Shots 4 and 6: the sisters recall the law that energy is only ever changed, and Enlumin sees the energy in the river that could one day become a city.
 
 ## Three contexts
-- **Civilization:** Food, cloth, light and trust are the foundations of every civilization; the old Santubong port traded iron and porcelain, and the vision of Kuching shows what grows from trust.
-- **Psychology:** Play builds connection, purpose gives identity, and belonging protects; a warning sign appears when the sisters stop looking at each other.
-- **Cycle and energy:** Sunlight becomes rice, rice becomes a child's laughter; the five phases feed each other when in balance.
+- **Civilization:** Food, cloth, light and trust are the foundations of every civilization; Enlumin sees what the river could become: a future city, Kuching.
+- **Psychology:** Busy with daily work, the sisters had drifted from why they do it; remembering a shared purpose together brings them closer. Here memory is a gift.
+- **Cycle and energy:** The Mandate's oldest law returns: energy is never created or destroyed, only changed. Enlumin sees the energy in a place the way you see rice in a seedling.
 
 ## Morals
-1. Small daily work carries great energy into other lives.
+1. Remembering why you do the work brings people together.
 2. Every civilization begins with people choosing to trust each other.
 
-**Caption:** Cloth, rice and light. That's a whole civilization. Part 2 of Enlumin.
+**Caption:** She remembered nothing, and she helped them remember everything. Part 2 of Enlumin.
 
 **Hashtags:** #Enlumin #Santubong #Kuching #Sarawak #Folklore

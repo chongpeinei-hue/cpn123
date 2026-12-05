@@ -2,19 +2,19 @@
   "brief": {
     "part_number": 6,
     "title": "The Light Returns",
-    "logline": "The King comes down to turn his daughters to stone; Enlumin speaks for them, the sisters repair what they broke, the five phases relight the light, and the villages live in peace.",
+    "logline": "The King comes down to turn his daughters to stone; Enlumin, who remembers nothing, shows him the love still inside them, Dayang remembers their repair, and the five phases relight the light.",
     "civilization": "The market is rebuilt with a crooked cloth woven by both villages' children; civilizations are built by people who repair.",
-    "psychology": "A witness's truth breaks the lie; a real apology names, owns and promises; justice moves from punishment to understanding.",
+    "psychology": "Seeing people as they are now, without grudges, reveals what anger hides; the community remembers repair as well as harm; justice moves from punishment to understanding.",
     "cycle_and_energy": "Thread becomes fire, fire becomes ash, ash becomes rice: nothing created, nothing destroyed, only changed. The Mandate is kept.",
     "morals": [
-      "The one who was hurt can be the one who heals.",
-      "What is repaired can be stronger than what was never broken.",
+      "Look at people as they are now, not only as you remember them.",
+      "Let people be remembered for how they mended, not only for how they broke.",
       "What matters is what you turn your energy into."
     ],
     "key_scenes": [
       "The King descends",
-      "Enlumin speaks",
-      "The memories",
+      "Enlumin sees the love inside them",
+      "Dayang testifies",
       "The apology",
       "The five phases relight the light",
       "The crooked cloth"
@@ -62,7 +62,7 @@
         "dialogue": [
           {
             "speaker": "Enlumin",
-            "line": "Wait. I'm the one they hurt. Let me speak."
+            "line": "I can't tell you about yesterday. But I can see now."
           }
         ],
         "on_screen_text": "",
@@ -71,12 +71,12 @@
       {
         "start": 14.0,
         "end": 20.0,
-        "visual": "Enlumin's light projects memories across the sky: the sisters splashing, the grain of sunlight, the cloth woven for both villages.",
+        "visual": "Enlumin's light passes through the kneeling sisters like sun through water. Inside each, under the shame, a warm gold glow, the two glows reaching for each other.",
         "narration": "",
         "dialogue": [
           {
             "speaker": "Enlumin",
-            "line": "Energy can't be destroyed. Their love only twisted. It can turn back."
+            "line": "Their love is still there. Energy can't be destroyed."
           }
         ],
         "on_screen_text": "",
@@ -85,16 +85,16 @@
       {
         "start": 20.0,
         "end": 27.0,
-        "visual": "The sisters face each other and take each other's hands, Sejinjang's rough and rice-calloused.",
+        "visual": "Dayang steps out from behind her mother and looks up at the giant King. Then the sisters take each other's hands.",
         "narration": "",
         "dialogue": [
           {
-            "speaker": "Sejinjang",
-            "line": "I'm sorry. Next time, I'll ask you first."
+            "speaker": "Dayang",
+            "line": "I remember. They mended our village all week."
           },
           {
-            "speaker": "Santubong",
-            "line": "And I'll ask before I defend."
+            "speaker": "Sejinjang",
+            "line": "I'm sorry. Next time, I'll ask you first."
           }
         ],
         "on_screen_text": "",
@@ -126,8 +126,8 @@
     ],
     "energy_moment": "Shot 6: thread becomes fire, fire becomes ash, ash becomes rice. Nothing is created or destroyed, only changed.",
     "morals": [
-      "The one who was hurt can be the one who heals.",
-      "What is repaired can be stronger than what was never broken.",
+      "Look at people as they are now, not only as you remember them.",
+      "Let people be remembered for how they mended, not only for how they broke.",
       "What matters is what you turn your energy into."
     ],
     "end_card": "Understand the place. Understand yourself. Enlumin.",

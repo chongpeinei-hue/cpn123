@@ -61,11 +61,11 @@
         "dialogue": [
           {
             "speaker": "Bayang",
-            "line": "She laughs at your rice."
+            "line": "Remember the copper coins? She laughs at your rice."
           },
           {
             "speaker": "Bayang",
-            "line": "She mocks your weaving."
+            "line": "Remember? Nobody watched you weave."
           }
         ],
         "on_screen_text": "",
@@ -101,7 +101,7 @@
       {
         "start": 27.0,
         "end": 34.0,
-        "visual": "Enlumin streaks between them like a comet, then a white flash as both blows strike it at once.",
+        "visual": "Enlumin streaks between them like a comet. She does not know who started it; she only sees two lights she loves. A white flash as both blows strike her at once.",
         "narration": "The light tried to stop them.",
         "dialogue": [
           {
