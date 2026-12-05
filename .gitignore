@@ -1,3 +1,4 @@
 .env
 venv/enlumin/story40/output/
 __pycache__/
+enlumin/renders/
