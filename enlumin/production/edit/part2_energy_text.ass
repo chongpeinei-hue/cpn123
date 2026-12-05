@@ -17,12 +17,12 @@ Style: Card,Liberation Serif,46,&H00FFFFFF,&H00FFFFFF,&H90000000,&H00000000,1,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:01.50,Hook,,0,0,0,,{\pos(360,322)\fs60}SHE REMEMBERS
-Dialogue: 0,0:00:00.00,0:00:01.50,Hook,,0,0,0,,{\pos(360,387)\fs60}NOTHING...
-Dialogue: 0,0:00:00.00,0:00:01.50,Hook,,0,0,0,,{\pos(360,465)\fs76\bord7\shad0\blur12\c&H38C8F5&\3c&H6AE3FF&\3a&H30&}BUT KNOWS
-Dialogue: 1,0:00:00.00,0:00:01.50,Hook,,0,0,0,,{\pos(360,465)\fs76\bord5\shad3\c&H38C8F5&\3c&H101010&}BUT KNOWS
-Dialogue: 0,0:00:00.00,0:00:01.50,Hook,,0,0,0,,{\pos(360,540)\fs76\bord7\shad0\blur12\c&H38C8F5&\3c&H6AE3FF&\3a&H30&}EVERYTHING
-Dialogue: 1,0:00:00.00,0:00:01.50,Hook,,0,0,0,,{\pos(360,540)\fs76\bord5\shad3\c&H38C8F5&\3c&H101010&}EVERYTHING
+Dialogue: 0,0:00:00.00,0:00:01.50,Hook,,0,0,0,,{\pos(360,315)\fs52}EVER FOUND SOMETHING
+Dialogue: 0,0:00:00.00,0:00:01.50,Hook,,0,0,0,,{\pos(360,377)\fs58}BY ACCIDENT...
+Dialogue: 0,0:00:00.00,0:00:01.50,Hook,,0,0,0,,{\pos(360,452)\fs72\bord7\shad0\blur12\c&H38C8F5&\3c&H6AE3FF&\3a&H30&}THAT CHANGED
+Dialogue: 1,0:00:00.00,0:00:01.50,Hook,,0,0,0,,{\pos(360,452)\fs72\bord5\shad3\c&H38C8F5&\3c&H101010&}THAT CHANGED
+Dialogue: 0,0:00:00.00,0:00:01.50,Hook,,0,0,0,,{\pos(360,527)\fs72\bord7\shad0\blur12\c&H38C8F5&\3c&H6AE3FF&\3a&H30&}EVERYTHING?
+Dialogue: 1,0:00:00.00,0:00:01.50,Hook,,0,0,0,,{\pos(360,527)\fs72\bord5\shad3\c&H38C8F5&\3c&H101010&}EVERYTHING?
 Dialogue: 0,0:00:00.00,0:00:01.50,Title,,0,0,0,,{\pos(360,960)}ENLUMIN
 Dialogue: 0,0:00:00.00,0:00:01.50,Sub,,0,0,0,,{\pos(360,1050)}PART 2
 Dialogue: 0,0:00:21.90,0:00:29.70,Law,,0,0,0,,{\pos(360,850)\fad(300,250)}{\c&H38C8F5&}1{\c&HFFFFFF&}  Energy is never created.
