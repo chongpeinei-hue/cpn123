@@ -1,7 +1,7 @@
 # Dreamina prompts: Part 5, Santubong's Side (4 × 10 s = 40 s)
 
 **Settings:** video generation, 9:16, 10 seconds (5 seconds for halves **a** and **b**). Add voice, music and on-screen text in CapCut.
-**Palette:** dawn rose, mist white, fading purple. **Enlumin's state:** off-screen, still hurt (she is with Grandfather Lin).
+**Palette:** dawn rose, mist white, fading purple. **Enlumin's state:** off-screen. Too weak to hold her shape, she has folded back into a faint spark, kept in Grandfather Lin's porcelain bowl.
 See `../production/PLAN_AND_CRAFT.md` for the character keys and craft rules.
 
 ---

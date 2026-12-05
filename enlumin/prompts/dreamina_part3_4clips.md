@@ -2,7 +2,7 @@
 
 **Settings:** video generation, 9:16, 10 seconds (5 seconds for halves **a** and **b**). Add voice, music and on-screen text in CapCut.
 **Palette:** bruised purple, storm green, lightning white. Santubong's side of the frame cool, Sejinjang's side warm.
-**Enlumin's state:** healthy gold, then distorted into white and violet lightning.
+**Enlumin's state:** healthy, then her headband's arc explodes into white and violet lightning.
 See `../production/PLAN_AND_CRAFT.md` for the character keys and craft rules.
 
 ---
@@ -59,7 +59,7 @@ Very wide mythic shot of a Borneo coast at stormy dusk. Two giant princess figur
 ## Clip 4 (30–40 s): Enlumin is distorted
 
 ```
-Stormy dusk over two riverside villages of stilt houses. A small orb of warm gold light with soft violet edges streaks between two clashing princess sisters like a comet; a blinding white flash. The orb splits into jagged white and violet lightning that spreads into the clouds: thunder over both villages, gusts tearing thatch from roofs and flipping wooden boats, heavy rain turning the river brown. In the purple clouds above, the faint face of a woman made of smoke smiles. Wide shot, the camera shaking. Stylized fantasy, no blood, stylized 3D animated film look, ancient Borneo, vertical 9:16.
+Stormy dusk over two riverside villages of stilt houses. Enlumin, a cheerful young woman with wide curious eyes behind round tortoiseshell glasses, dark brown hair in a big curly bun, a mustard-yellow coat over a white top, and a thin silver headband with two prongs and an arc of blue lightning crackling between them, runs between two clashing princess sisters with her arms spread wide; a blinding white flash. The lightning arc above her head explodes into jagged white and violet lightning that spreads into the clouds: thunder over both villages, gusts tearing thatch from roofs and flipping wooden boats, heavy rain turning the river brown. In the purple clouds above, the faint face of a woman made of smoke smiles. Wide shot, the camera shaking. Stylized fantasy, no blood, stylized 3D animated film look, ancient Borneo, vertical 9:16.
 ```
 
 - **Enlumin:** *"Stop! You're sisters!"*

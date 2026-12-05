@@ -1,4 +1,18 @@
-# Character avatar prompts: Puteri Santubong and Puteri Sejinjang
+# Character avatar prompts
+
+## Locked reference images
+
+| Character | Image | Use it for |
+|---|---|---|
+| Puteri Santubong | `../references/santubong.jpg` | First frame and character reference in every clip with her |
+| Puteri Sejinjang | `../references/sejinjang.jpg` | First frame and character reference in every clip with her |
+| Enlumin | `../references/enlumin.jpg` | Character reference; regenerate once in the film style (see below) |
+
+The sisters' images are 16:9. For the 9:16 videos, make a vertical version of each first: regenerate with the same image as reference and "vertical 9:16, full body", or extend the canvas upward and downward. A 16:9 first frame gives a 16:9 video.
+
+---
+
+## Puteri Santubong and Puteri Sejinjang
 
 These prompts work with most text-to-image models. Use the same **style block** for every image, so the two sisters look like they belong in the same film.
 
@@ -64,8 +78,10 @@ Add the same style block to each prompt.
 
 ### Enlumin
 
+Locked reference: `../references/enlumin.jpg`. Regenerate it once with this prompt, using that image as the character reference, so she matches the sisters' film look and gets a warm background instead of purple (purple belongs to Bayang).
+
 ```
-Enlumin, a small floating orb of warm gold light with soft violet edges, no face, the size of a mango, gently pulsing like a slow heartbeat, tiny motes of light drifting off it like pollen. Hovering just above wet sand on a Borneo beach at dawn, its glow reflected in the thin film of seawater. Innocent, curious, newborn. Colours: warm gold, soft violet.
+Enlumin, a cheerful young woman, wide curious brown eyes behind round tortoiseshell glasses, an open delighted smile, dark brown hair in a big curly bun, a mustard-yellow coat over a white top, a thin silver headband with two prongs and an arc of bright blue lightning crackling between them. Waving one hand hello. Standing knee-deep in clear shallow sea at Santubong beach at golden morning, the mountain shaped like a sleeping woman behind her, warm gold light on her face. Innocent, newborn, curious about everything. Stylized 3D animated feature film look, cinematic lighting, vertical 9:16.
 ```
 
 ### Bayang

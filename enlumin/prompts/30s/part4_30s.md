@@ -10,13 +10,13 @@
 **1a (5 s): the morning after**
 
 ```
-Flat grey morning on a storm-wrecked Borneo beach. A child's sandal half-buried in wet sand. Sejinjang, sturdy, sun-browned, messy bun with a crown of river stones, gold and terracotta baju kurung stained with mud, kneels and cups a small orb of faint grey-blue light; a thin painful spark crackles across it. Behind her, a mountain shaped like a sleeping woman has a fresh cleft down its face. Still and quiet. Stylized 3D animated film look, ancient Borneo, vertical 9:16.
+Flat grey morning on a storm-wrecked Borneo beach. A child's sandal half-buried in wet sand. Sejinjang, sturdy, sun-browned, messy bun with a crown of river stones, gold and terracotta baju kurung stained with mud, kneels and gently lifts the head of Enlumin, a young woman with dark brown hair in a loose curly bun, cracked round tortoiseshell glasses, a muddy mustard-yellow coat, and a thin silver headband with two prongs whose lightning arc is only a faint grey flicker, who lies dazed in the sand. Behind her, a mountain shaped like a sleeping woman has a fresh cleft down its face. Still and quiet. Stylized 3D animated film look, ancient Borneo, vertical 9:16.
 ```
 
 **1b (5 s): both sisters hold the light**
 
 ```
-On the grey beach, Santubong, tall, slender, very long straight black hair with silver threads, teal and indigo baju kurung, a bruise on her cheek, kneels facing her sister Sejinjang, sturdy, sun-browned, messy bun with a crown of river stones. Together they hold a small flickering grey-blue orb of light between their four hands, tears in their eyes; the orb pulses once, a little warmer. Slow push-in. Stylized 3D animated film look, ancient Borneo, vertical 9:16.
+On the grey beach, Santubong, tall, slender, very long straight black hair with silver threads, teal and indigo baju kurung, a bruise on her cheek, kneels facing her sister Sejinjang, sturdy, sun-browned, messy bun with a crown of river stones. Between them sits Enlumin, a young woman with dark brown hair in a loose curly bun, cracked round tortoiseshell glasses, a muddy mustard-yellow coat, and a thin silver headband with two prongs whose lightning arc is only a faint grey flicker; each sister holds one of her hands, tears in their eyes, and the arc above her head flickers once, a little brighter. Slow push-in. Stylized 3D animated film look, ancient Borneo, vertical 9:16.
 ```
 
 - **Enlumin** (small, curious): *"Who are you? Did something happen to me?"*
@@ -29,7 +29,7 @@ On the grey beach, Santubong, tall, slender, very long straight black hair with 
 **2a (5 s): Dayang in the dark**
 
 ```
-A flooded kampung of stilt houses under a dark midday sky: upturned wooden boats, burst rice sacks floating. A small Malay fisherman's daughter about seven years old, short black hair, faded blue sarong, sits on half-drowned wooden steps hugging her knees and looks up at a faint grey-blue light coming toward her. High angle, still. Stylized 3D animated film look, ancient Borneo, vertical 9:16.
+A flooded kampung of stilt houses under a dark midday sky: upturned wooden boats, burst rice sacks floating. A small Malay fisherman's daughter about seven years old, short black hair, faded blue sarong, sits on half-drowned wooden steps hugging her knees and looks up as a faint grey flicker of light comes toward her: the headband arc of a young woman in cracked round glasses and a muddy yellow coat, helped along by two princesses. High angle, still. Stylized 3D animated film look, ancient Borneo, vertical 9:16.
 ```
 
 **2b (5 s): the stone and the ripples**

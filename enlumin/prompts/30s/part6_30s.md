@@ -19,7 +19,7 @@ Very wide shot of a Borneo bay. The clouds roll back like a curtain and a stairc
 **2a (5 s): the light sees**
 
 ```
-An old Chinese junk trader with a thin white beard and a faded indigo cotton jacket holds up a white porcelain bowl. A small orb of faint blue light rises from it and passes through two kneeling princess sisters like sunlight through water; inside each, a warm gold glow appears, the two glows reaching toward each other. Soft light from above. Stylized 3D animated film look, ancient Borneo, vertical 9:16.
+An old Chinese junk trader with a thin white beard and a faded indigo cotton jacket holds up a white porcelain bowl. A tiny faint blue spark rises from it and unfolds into Enlumin, a young woman in round tortoiseshell glasses and a mustard-yellow coat, the lightning arc on her silver headband faint and blue; the light from her headband passes through two kneeling princess sisters like sunlight through water; inside each, a warm gold glow appears, the two glows reaching toward each other. Soft light from above. Stylized 3D animated film look, ancient Borneo, vertical 9:16.
 ```
 
 **2b (5 s): Dayang speaks up**
@@ -39,7 +39,7 @@ A small Malay fisherman's daughter about seven, short black hair, faded blue sar
 **3a (5 s): the light is relit**
 
 ```
-Close-up: slender hands twist torn silver threads into a wick; it catches a small flame, and a floating orb of light rises from it, turning blue, then violet, then warm gold. Fine ash drifts down into a flooded padi field, and the drowned rice plants lift their heads under the spreading golden light. Stylized 3D animated film look, ancient Borneo, vertical 9:16.
+Close-up: slender hands twist torn silver threads into a wick; it catches a small flame, and the flame leaps to the silver headband of Enlumin, a young woman in round tortoiseshell glasses and a mustard-yellow coat; the lightning arc between the prongs blazes blue, then violet, then warm gold, and she smiles. Fine ash drifts down into a flooded padi field, and the drowned rice plants lift their heads under the spreading golden light. Stylized 3D animated film look, ancient Borneo, vertical 9:16.
 ```
 
 **3b (5 s): Kuching**

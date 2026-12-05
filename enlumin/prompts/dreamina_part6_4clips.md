@@ -1,7 +1,7 @@
 # Dreamina prompts: Part 6, The Light Returns (4 × 10 s = 40 s)
 
 **Settings:** video generation, 9:16, 10 seconds (5 seconds for halves **a** and **b**). Add voice, music and on-screen text in CapCut.
-**Palette:** light from above; gold, violet and blue; then dusk into city lights. **Enlumin's state:** faint blue, then relit blue → violet → gold.
+**Palette:** light from above; gold, violet and blue; then dusk into city lights. **Enlumin's state:** a faint blue spark in Lin's bowl that unfolds into her, dim; then her headband's arc is relit blue → violet → gold.
 See `../production/PLAN_AND_CRAFT.md` for the character keys and craft rules.
 
 ---
@@ -18,7 +18,7 @@ Very wide shot of a Borneo bay. The clouds roll back like a curtain and a stairc
 ## Clip 2 (10–20 s): "But I can see now."
 
 ```
-An old Chinese junk trader with a thin white beard and a faded indigo cotton jacket holds up a white porcelain bowl. A small orb of faint blue light rises out of it and drifts toward two princess sisters kneeling on a black rock. The light passes through them like sunlight through water, and inside each sister a warm gold glow appears beneath her chest, the two glows reaching toward each other. Slow push-in, soft light from above. Stylized 3D animated film look, ancient Borneo, vertical 9:16.
+An old Chinese junk trader with a thin white beard and a faded indigo cotton jacket holds up a white porcelain bowl. A tiny faint blue spark rises out of it and unfolds into Enlumin, a young woman in round tortoiseshell glasses and a mustard-yellow coat, the lightning arc on her silver headband faint and blue. She walks to two princess sisters kneeling on a black rock, and the light from her headband passes through them like sunlight through water, and inside each sister a warm gold glow appears beneath her chest, the two glows reaching toward each other. Slow push-in, soft light from above. Stylized 3D animated film look, ancient Borneo, vertical 9:16.
 ```
 
 - **Enlumin:** *"I can't tell you about yesterday. But I can see now. Their love is still there. Energy can't be destroyed."*
@@ -39,7 +39,7 @@ A small Malay fisherman's daughter about seven years old, short black hair, fade
 **4a (5 s): the light is relit**
 
 ```
-Close-up: slender hands twist torn silver threads into a wick; it catches a small flame, and a floating orb of light rises from it, turning blue, then violet, then warm gold. Fine ash drifts down into a flooded padi field, and the drowned rice plants lift their heads under the spreading golden light. Stylized 3D animated film look, ancient Borneo, vertical 9:16.
+Close-up: slender hands twist torn silver threads into a wick; it catches a small flame, and the flame leaps to the silver headband of Enlumin, a young woman in round tortoiseshell glasses and a mustard-yellow coat; the lightning arc between the prongs blazes blue, then violet, then warm gold, and she smiles. Fine ash drifts down into a flooded padi field, and the drowned rice plants lift their heads under the spreading golden light. Stylized 3D animated film look, ancient Borneo, vertical 9:16.
 ```
 
 **4b (5 s): Kuching**

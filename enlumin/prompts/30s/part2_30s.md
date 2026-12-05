@@ -16,7 +16,7 @@ Night on a Borneo beach. A column of gold and violet light bursts up from the sa
 **1b (5 s): finding Enlumin**
 
 ```
-Golden morning in a clear green shallow sea. Sejinjang, sturdy, sun-browned, messy bun with a crown of river stones, gold and terracotta baju kurung, wades over laughing and gently cups a small floating orb of warm gold light with soft violet edges in her palms; it pulses happily and lights her face. Santubong, tall, slender, very long straight black hair with silver threads, teal baju kurung, leans in, smiling. Slow push-in. Stylized 3D animated film look, ancient Borneo, vertical 9:16.
+Golden morning in a clear green shallow sea. Standing knee-deep in the shallows, blinking at everything for the first time, is Enlumin, a cheerful young woman with wide curious eyes behind round tortoiseshell glasses, dark brown hair in a big curly bun, a mustard-yellow coat over a white top, and a thin silver headband with two prongs and an arc of blue lightning crackling between them. Sejinjang, sturdy, sun-browned, messy bun with a crown of river stones, gold and terracotta baju kurung, wades over laughing and takes her hands; Enlumin waves shyly and the arc above her head crackles happily. Santubong, tall, slender, very long straight black hair with silver threads, teal baju kurung, leans in, smiling. Slow push-in. Stylized 3D animated film look, ancient Borneo setting, vertical 9:16.
 ```
 
 - **Sejinjang** (whisper, over 1a): *"Did you see that?"*
@@ -26,7 +26,7 @@ Golden morning in a clear green shallow sea. Sejinjang, sturdy, sun-browned, mes
 ## Clip 2 (10–20 s): They remember the Mandate
 
 ```
-Two Sarawak Malay princess sisters sit on a black rock by the sea. Santubong: tall, slender, very long straight black hair with silver threads, teal and indigo baju kurung. Sejinjang: sturdy, sun-browned, messy bun with a crown of river stones, gold and terracotta baju kurung. A small floating orb of gold light between them brightens and washes over their faces. Their eyes widen; golden memory mist swirls around them showing a palace of clouds and a king on a sunrise throne. They speak together, then hug, laughing, almost falling off the rock. Stylized 3D animated film look, ancient Borneo, vertical 9:16.
+Two Sarawak Malay princess sisters sit on a black rock by the sea. Santubong: tall, slender, very long straight black hair with silver threads, teal and indigo baju kurung. Sejinjang: sturdy, sun-browned, messy bun with a crown of river stones, gold and terracotta baju kurung. Between them sits Enlumin, a cheerful young woman with wide curious eyes behind round tortoiseshell glasses, dark brown hair in a big curly bun, a mustard-yellow coat over a white top, and a thin silver headband with two prongs and an arc of blue lightning crackling between them; the arc above her head brightens and gold light washes over the sisters' faces. Their eyes widen; golden memory mist swirls around them showing a palace of clouds and a king on a sunrise throne. They speak together, then hug, laughing, almost falling off the rock. Stylized 3D animated film look, ancient Borneo, vertical 9:16.
 ```
 
 - **Enlumin:** *"Keep the peace."*
@@ -39,7 +39,7 @@ Two Sarawak Malay princess sisters sit on a black rock by the sea. Santubong: ta
 ## Clip 3 (20–30 s): The city that could be
 
 ```
-Dusk at a wide bend of a jungle river in Borneo, mangroves and mudflats. A small floating orb of gold light with violet edges rises above the water and glows; in its light a translucent golden vision appears over the river: a future city waterfront, an S-shaped bridge glittering, rows of old shophouses, thousands of lit windows. Two princess sisters watch from the bank, one tall with very long straight hair, one sturdy with a crowned bun; the tall one puts her arm around her sister. The vision fades and the camera tilts up to one cloud with a faint purple glow. Stylized 3D animated film look, vertical 9:16.
+Dusk at a wide bend of a jungle river in Borneo, mangroves and mudflats. Enlumin, a cheerful young woman with wide curious eyes behind round tortoiseshell glasses, dark brown hair in a big curly bun, a mustard-yellow coat over a white top, and a thin silver headband with two prongs and an arc of blue lightning crackling between them, stands at the water's edge; the arc above her head blazes, and in its light a translucent golden vision appears over the river: a future city waterfront, an S-shaped bridge glittering, rows of old shophouses, thousands of lit windows. Two princess sisters watch from the bank, one tall with very long straight hair, one sturdy with a crowned bun; the tall one puts her arm around her sister. The vision fades and the camera tilts up to one cloud with a faint purple glow. Stylized 3D animated film look, vertical 9:16.
 ```
 
 - **Enlumin:** *"It isn't a memory. It's what this river could become."*

@@ -1,7 +1,7 @@
 # Dreamina prompts: Part 1, The Light That Fell (4 × 10 s = 40 s)
 
 **Settings:** video generation, 9:16, 10 seconds (5 seconds for halves **a** and **b**). Add voice, music and on-screen text in CapCut.
-**Palette:** night indigo, starlight silver, spark gold. **Enlumin's state:** a small spark, healthy gold.
+**Palette:** night indigo, starlight silver, spark gold. **Enlumin's state:** folded into a tiny gold spark. She unfolds into her full form in Part 2.
 See `../production/PLAN_AND_CRAFT.md` for the character keys and craft rules.
 
 ---

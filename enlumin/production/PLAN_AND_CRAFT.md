@@ -74,26 +74,28 @@ The colour tells the story even with the sound off.
 
 ### Enlumin's states
 
-She is a light with no face, so her colour and movement are her whole performance.
+Enlumin is a young woman in round glasses and a mustard-yellow coat, with a silver two-pronged headband. The lightning arc between the prongs is her life force: its colour and strength show how she is. Her glasses, coat and headband are the only modern-looking things in the old world, on purpose: she is knowledge from outside time.
 
 | State | Look | Movement |
 |---|---|---|
-| Healthy (Parts 1, 2) | Warm gold orb, soft violet edges | Floats, pulses like a slow heartbeat |
-| Distorted (Part 3) | Jagged white and violet lightning | Splits, crackles, spreads into the clouds |
-| Hurt (Part 4, start of Part 6) | Faint grey-blue flicker, a painful spark across it | Barely floats, stutters |
-| Relit (Part 6) | Blue, then violet, then gold | Rises and spreads like dawn |
+| Folded (Part 1) | A tiny gold spark in the hornbill's basket | Falls, drifts, rests; then bursts up as a column of light |
+| Healthy (Part 2) | Bright blue arc, wide-eyed, smiling, waving | Curious, bouncy, looks at everything as if for the first time |
+| Distorted (Part 3) | The arc explodes into jagged white and violet lightning | Arms flung wide, hair blown loose, lightning pouring from her into the clouds |
+| Hurt (Part 4) | Arc a faint grey flicker, glasses cracked, coat muddy | Lies dazed, sits only with help |
+| Folded again (Part 5) | Too weak to hold her shape: a faint spark in Grandfather Lin's porcelain bowl | Off screen |
+| Relit (Part 6) | The spark unfolds into her, dim; then the arc blazes blue, violet, gold | Stands, smiles, light spreads from her |
 
 ---
 
 ## 4. Character keys
 
-Dreamina does not remember earlier clips, so each prompt repeats the key of every character in it. Copy them exactly. Full avatar prompts are in `../prompts/character_avatars.md`.
+Dreamina does not remember earlier clips, so each prompt repeats the key of every character in it. Copy them exactly. Full avatar prompts are in `../prompts/character_avatars.md`, and the locked reference images for Santubong, Sejinjang and Enlumin are in `../references/`.
 
 | Character | Key to paste |
 |---|---|
 | Santubong | tall, slender, very long straight black hair with silver threads, teal and indigo baju kurung, silver wave-pattern songket |
 | Sejinjang | sturdy, broad-shouldered, sun-browned, messy bun with a crown of river stones, gold and terracotta baju kurung, green songket |
-| Enlumin | a small floating orb of warm gold light with soft violet edges, no face |
+| Enlumin | a cheerful young woman with wide curious eyes behind round tortoiseshell glasses, dark brown hair in a big curly bun, a mustard-yellow coat over a white top, and a thin silver headband with two prongs and an arc of blue lightning crackling between them |
 | Bayang | a woman-shaped figure of purple dusk smoke, long hair drifting without wind, eyes like two small mirrors |
 | Prince Serapi | a handsome young Borneo hill prince, gold headcloth, dark red songket, easy charming smile |
 | Grandfather Lin | an old Chinese junk trader, thin white beard, faded indigo cotton jacket, kind deep-lined eyes |
@@ -112,7 +114,7 @@ Every prompt follows the same order, because video models give most weight to wh
 3. **The one action:** a single verb chain, said plainly.
 4. **Where:** the place, in a few concrete nouns.
 5. **Light and colour:** from the colour arc above.
-6. **Style tail** (same every time): `stylized 3D animated film look, cinematic lighting, ancient Borneo, no modern objects, vertical 9:16`
+6. **Style tail** (same every time): `stylized 3D animated film look, cinematic lighting, ancient Borneo, no modern objects, vertical 9:16`. In clips with Enlumin, write `ancient Borneo setting` instead of `no modern objects`, or the model may remove her glasses and coat.
 
 Rules of thumb:
 
@@ -143,7 +145,7 @@ Rules of thumb:
 
 | Step | Tool | Output |
 |---|---|---|
-| 1. Avatars | Dreamina image generation | One locked image per character (start with the two sisters, then Enlumin and Bayang) |
+| 1. Avatars | Dreamina image generation | Santubong, Sejinjang and Enlumin are locked (`../references/`); make vertical 9:16 versions, then Bayang, Lin, Dayang, Serapi and the King |
 | 2. Keyframes | Dreamina image generation, using the avatar as reference | One first-frame image per clip (or per half) |
 | 3. Video | Dreamina image-to-video, 9:16, 10 s (or 5 s for halves) | 2 to 4 versions per clip; keep the best |
 | 4. Continuity | Last frame of one clip becomes the first frame of the next where the scene continues | Smooth cuts |
