@@ -10,6 +10,50 @@
 
 The sisters' images are 16:9. For the 9:16 videos, make a vertical version of each first: regenerate with the same image as reference and "vertical 9:16, full body", or extend the canvas upward and downward. A 16:9 first frame gives a 16:9 video.
 
+## Vertical avatar frames for Dreamina (from the locked images)
+
+In Dreamina, choose **AI Image**, ratio **9:16**, upload the locked image as the **reference**, then paste the prompt. The prompt only sets the pose, framing and background; the reference image carries the face and costume. A plain background makes the best reference for every later scene.
+
+### Frame A: Santubong
+
+Reference: `../references/santubong.jpg`
+
+```
+The same princess as the reference image, Puteri Santubong. Full body, standing, three-quarter view, calm small smile, eyes lowered, holding the carved wooden belidak weaving beater in both hands at her waist. Keep her face, very long straight black hair with silver threads, silver hairpin, teal and indigo baju kurung with gold trim, sheer veil and silver wave-pattern songket exactly the same. Plain soft warm-grey background, even soft light. Stylized 3D animated feature film look. Vertical 9:16.
+```
+
+### Frame B: Sejinjang
+
+Reference: `../references/sejinjang.jpg`
+
+```
+The same princess as the reference image, Puteri Sejinjang. Full body, standing, three-quarter view, laughing with her head tilted back, the tall wooden antan rice pestle resting on her shoulder, one hand on her hip. Keep her face, messy bun with the crown of river stones, gold baju kurung with terracotta trim, green rice-pattern songket, gold belt buckle and stacked gold bangles exactly the same. Plain soft warm-grey background, even soft light. Stylized 3D animated feature film look. Vertical 9:16.
+```
+
+### Frame C: Enlumin
+
+Reference: `../references/enlumin.jpg`
+
+```
+The same young woman as the reference image, Enlumin. Full body, standing barefoot, waving one hand hello, wide curious eyes, open delighted smile. Keep her face, round tortoiseshell glasses, big curly dark brown bun and silver two-pronged headband with an arc of bright blue lightning between the prongs exactly the same. A knee-length mustard-yellow coat over a white top and simple dark trousers. Plain soft warm-gold background, even soft light. Stylized 3D animated feature film look, matching soft cinematic rendering. Vertical 9:16.
+```
+
+### Frame D: all three together (for size and style)
+
+References: frames A, B and C (if your Dreamina version takes only one reference, use frame A and describe the others)
+
+```
+Full body lineup of three characters standing side by side on a plain soft warm-grey background, even soft light. Left: Puteri Santubong, the tallest, slender, very long straight black hair with silver threads, teal and indigo baju kurung, holding a wooden weaving beater. Centre: Enlumin, the shortest, a young woman in round tortoiseshell glasses, big curly dark brown bun, silver two-pronged headband with a blue lightning arc, mustard-yellow coat, waving. Right: Puteri Sejinjang, medium height, sturdy, sun-browned, messy bun with a crown of river stones, gold and terracotta baju kurung, green songket, a tall wooden pestle on her shoulder, laughing. Stylized 3D animated feature film look. Vertical 9:16.
+```
+
+### Frame E: the hornbill (for Part 1)
+
+```
+A rhinoceros hornbill in flight, side view, wings spread wide, black and white feathers, a large curved red-orange casque on its beak, holding a small woven rattan basket in its beak with a tiny spark of warm gold light inside. Plain soft deep-indigo background, even soft light. Stylized 3D animated feature film look. Vertical 9:16.
+```
+
+**Check each frame:** the face matches the reference, the props are right (belidak, antan, headband), and there's no text or modern object (except Enlumin's glasses and coat). Then use these frames as the reference whenever a character appears in a scene image.
+
 ---
 
 ## Puteri Santubong and Puteri Sejinjang
