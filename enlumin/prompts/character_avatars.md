@@ -55,3 +55,45 @@ modern clothing, western ball gown, tiara, modern fishing reel, carbon fishing r
 - **Keep the props.** Show the belidak or loose thread with Santubong and the antan or rice with Sejinjang, so viewers can tell them apart in a 2-second shot.
 - **Avoid modern objects.** The fishing reels in the reference image are modern. Use bamboo hand lines or a woven fish trap.
 - **For video,** generate the avatar image first and use image-to-video, so the face stays the same across shots.
+
+---
+
+## Supporting cast
+
+Add the same style block to each prompt.
+
+### Enlumin
+
+```
+Enlumin, a small floating orb of warm gold light with soft violet edges, no face, the size of a mango, gently pulsing like a slow heartbeat, tiny motes of light drifting off it like pollen. Hovering just above wet sand on a Borneo beach at dawn, its glow reflected in the thin film of seawater. Innocent, curious, newborn. Colours: warm gold, soft violet.
+```
+
+### Bayang
+
+```
+Bayang, a woman-shaped figure made entirely of purple dusk smoke, slender and elegant, long hair drifting upward as if underwater though there is no wind, her eyes two small round mirrors that reflect whoever looks at her. Half-dissolved at the edges, curling around the edge of a storm cloud at twilight. Quiet, intimate, unsettling rather than monstrous. Colours: violet, plum, dusk grey.
+```
+
+### Prince Serapi
+
+```
+Prince Serapi, a handsome young Borneo hill prince in his twenties, an easy charming smile, confident posture. Gold headcloth (tengkolok), dark red songket jacket with gold thread, a sash with a carved wooden-hilted keris. Standing on the veranda of a hilltop longhouse with misty jungle hills behind him at golden hour. Mood: generous, admired, never refused.
+```
+
+### Grandfather Lin
+
+```
+Grandfather Lin, an old Chinese junk trader in his seventies, thin white beard, deep laugh lines, kind patient eyes, hair tied in a small knot. Faded indigo cotton jacket and loose trousers. Sitting on a crate of blue-and-white porcelain bowls beside a moored wooden junk with red sails at a Borneo river mouth, holding a small white porcelain bowl in both hands. Mood: calm, wise, remembers everything.
+```
+
+### Dayang
+
+```
+Dayang, a small Malay fisherman's daughter about seven years old, short black hair, big round eyes, a faded blue sarong and bare feet. Standing on the wooden steps of a stilt house at the river mouth at dusk, holding a small woven fish basket, glancing nervously at the darkening sky. Mood: shy and afraid of the dark, but brave when it matters.
+```
+
+### The King of Kayangan
+
+```
+The King of Kayangan, a giant king formed of cloud and sunrise light filling the sky, a crown of radiating light rays, a long beard of mist, a calm vast face, seated on a throne of morning cloud above a palace with pillars of light. Majestic, stern but loving. Colours: dawn gold, pearl white, pale rose.
+```

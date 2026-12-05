@@ -35,7 +35,7 @@ Golden morning, clear green shallow sea at Santubong beach, stylized 3D animated
 Two Sarawak Malay princess sisters sit on a black rock by the sea, stylized 3D animated film look. Santubong: tall, slender, very long straight black hair with silver threads, teal and indigo baju kurung. Sejinjang: sturdy, sun-browned, messy bun with a crown of river stones, gold and terracotta baju kurung. A small floating orb of gold light between them brightens and washes over their faces. Their eyes widen; golden memory mist swirls around them showing a palace of clouds with pillars of morning light and a king on a sunrise throne. They speak together, then hug, laughing, almost falling off the rock. The orb floats between them, glowing. Vertical 9:16, emotional, warm.
 ```
 
-- **Dialogue:** Enlumin: *"Keep the peace."* Santubong: *"Father's words. The Mandate."* Both sisters: *"You can only choose what it becomes."* Sejinjang: *"She doesn't remember Father, and she brought him back to us."*
+- **Dialogue:** Enlumin: *"Keep the peace."* Santubong: *"Father's Mandate."* Both sisters: *"You can only choose what it becomes."* Sejinjang: *"She doesn't remember Father. She brought him back."*
 - **On-screen text:** ENERGY IS NEVER CREATED OR DESTROYED
 - **Sound:** one deep gong, a choir swelling, then laughter and kompang drums.
 
