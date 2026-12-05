@@ -25,8 +25,8 @@ Dialogue: 0,0:00:00.00,0:00:01.50,Hook,,0,0,0,,{\pos(360,527)\fs72\bord7\shad0\b
 Dialogue: 1,0:00:00.00,0:00:01.50,Hook,,0,0,0,,{\pos(360,527)\fs72\bord5\shad3\c&H38C8F5&\3c&H101010&}EVERYTHING?
 Dialogue: 0,0:00:00.00,0:00:01.50,Title,,0,0,0,,{\pos(360,960)}ENLUMIN
 Dialogue: 0,0:00:00.00,0:00:01.50,Sub,,0,0,0,,{\pos(360,1050)}PART 2
-Dialogue: 0,0:00:21.90,0:00:29.70,Law,,0,0,0,,{\pos(360,850)\fad(300,250)}{\c&H38C8F5&}1{\c&HFFFFFF&}  Energy is never created.
-Dialogue: 0,0:00:24.10,0:00:29.70,Law,,0,0,0,,{\pos(360,915)\fad(300,250)}{\c&H38C8F5&}2{\c&HFFFFFF&}  Energy is never destroyed.
-Dialogue: 0,0:00:26.30,0:00:29.70,Law,,0,0,0,,{\pos(360,980)\fad(300,250)}{\c&H38C8F5&}3{\c&HFFFFFF&}  It only changes form.
-Dialogue: 0,0:00:27.80,0:00:29.70,Small,,0,0,0,,{\pos(360,1045)\fad(300,250)}Even matter is energy: E = mc² (Einstein)
-Dialogue: 0,0:00:29.80,0:00:31.50,Card,,0,0,0,,{\pos(360,1000)\fad(300,0)}Understand the place.\NUnderstand yourself.\N{\c&H38C8F5&}Enlumin.
+Dialogue: 0,0:00:19.92,0:00:27.72,Law,,0,0,0,,{\pos(360,850)\fad(300,250)}{\c&H38C8F5&}1{\c&HFFFFFF&}  Energy is never created.
+Dialogue: 0,0:00:22.12,0:00:27.72,Law,,0,0,0,,{\pos(360,915)\fad(300,250)}{\c&H38C8F5&}2{\c&HFFFFFF&}  Energy is never destroyed.
+Dialogue: 0,0:00:24.32,0:00:27.72,Law,,0,0,0,,{\pos(360,980)\fad(300,250)}{\c&H38C8F5&}3{\c&HFFFFFF&}  It only changes form.
+Dialogue: 0,0:00:25.82,0:00:27.72,Small,,0,0,0,,{\pos(360,1045)\fad(300,250)}Even matter is energy: E = mc² (Einstein)
+Dialogue: 0,0:00:29.70,0:00:31.50,Card,,0,0,0,,{\pos(360,1000)\fad(300,0)}Understand the place.\NUnderstand yourself.\N{\c&H38C8F5&}Enlumin.
