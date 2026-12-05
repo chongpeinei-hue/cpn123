@@ -26,7 +26,7 @@ Read this before generating any clip. It covers the format, the visual rules tha
 | Part | Title | What changes | Energy moment |
 |---|---|---|---|
 | 1 | The Light That Fell | The Mandate is given; Bayang's storm makes the light fall past the wonders to Santubong | The fall becomes heat, the heat moves the river |
-| 2 | The Light Is Born | The sisters find Enlumin; her innocence makes them remember the Mandate; the vision of Kuching | Light wakes memory |
+| 2 | The Light Is Born | Before Serapi comes, the sisters live happily together; at sunrise the King sends Enlumin as a blessing; she makes them remember the Mandate and warns that jealousy will come with a prince; they laugh it off | Sunrise becomes Enlumin; light wakes memory |
 | 3 | The Storm | Bayang whispers; Serapi proposes; the sisters fight; Enlumin is hurt and distorted | Light becomes thunder, wind and rain |
 | 4 | The Cost | The sisters find Enlumin hurt and the village dark; the stone and ripples; the four teacups | Anger becomes guilt, guilt can become repair |
 | 5 | Santubong's Side | The old wound; Bayang has no power over a light without memory; envy turned to admiration | Envy becomes admiration |
@@ -171,7 +171,7 @@ Rules of thumb:
 | Part | Clip 1 (0–10 s) | Clip 2 (10–20 s) | Clip 3 (20–30 s) |
 |---|---|---|---|
 | 1 | The King gives the light | The storm and the fall (a: Bayang, b: the wonders) | The river carries it home |
-| 2 | The light is born (a: the pillar, b: finding Enlumin) | They remember the Mandate | The city that could be |
+| 2 | The sunrise speaks (a: the sisters at sunrise, b: the blessing arrives) | They remember the Mandate | The warning (a: Enlumin sees, b: the sisters laugh) |
 | 3 | The whisper (a: the proposal, b: the wisp between them) | The fight (a: face-off, b: cleft and islands) | Enlumin is distorted |
 | 4 | "I believe you." (a: morning after, b: both hold the light) | The cost (a: Dayang, b: the ripples) | The four teacups |
 | 5 | The torn cloth (a: loom, b: memory) | Who told you? (a: realisation, b: Bayang on Satang) | Envy becomes admiration (a: Serapi leaves, b: hands joined) |
