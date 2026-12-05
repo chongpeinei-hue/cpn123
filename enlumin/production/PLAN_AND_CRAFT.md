@@ -9,13 +9,13 @@ Read this before generating any clip. It covers the format, the visual rules tha
 | | |
 |---|---|
 | Series | 6 parts, one 40-second vertical video each |
-| Each part | 4 clips × 10 seconds, generated in Dreamina, assembled in CapCut |
-| Total | 24 clips, 4 minutes |
+| Each part | **30 s version:** 3 clips × 10 seconds (`../prompts/30s/`). **40 s version:** 4 clips × 10 seconds (`../prompts/dreamina_partN_4clips.md`). Generated in Dreamina, assembled in CapCut |
+| Total | 30 s version: 18 clips, 3 minutes. 40 s version: 24 clips, 4 minutes |
 | Aspect | 9:16, export 1080 × 1920 |
 | Voice | Added in CapCut after the pictures are done (narrator, dialogue) |
 | End card | Every part: *Understand the place. Understand yourself. Enlumin.* |
 
-**Spoken-word budget:** at most about 22 words per 10-second clip (about 2.5 words a second, with room to breathe). Every clip script in this folder keeps to it.
+**Spoken-word budget:** at most about 22 words per 10-second clip, so about 60 words for a 30-second part (about 2.5 words a second, with room to breathe). Every clip script in this folder keeps to it.
 
 **Halves:** when a clip has two locations, it is split into **a** and **b**, two 5-second generations cut together. Dreamina handles one place and one action well, and two places badly.
 
@@ -164,7 +164,20 @@ Rules of thumb:
 
 ---
 
-## 8. The 24-clip map
+## 8. The 18-clip map (30 s version)
+
+| Part | Clip 1 (0–10 s) | Clip 2 (10–20 s) | Clip 3 (20–30 s) |
+|---|---|---|---|
+| 1 | The King gives the light | The storm and the fall (a: Bayang, b: the wonders) | The river carries it home |
+| 2 | The light is born (a: the pillar, b: finding Enlumin) | They remember the Mandate | The city that could be |
+| 3 | The whisper (a: the proposal, b: the wisp between them) | The fight (a: face-off, b: cleft and islands) | Enlumin is distorted |
+| 4 | "I believe you." (a: morning after, b: both hold the light) | The cost (a: Dayang, b: the ripples) | The four teacups |
+| 5 | The torn cloth (a: loom, b: memory) | Who told you? (a: realisation, b: Bayang on Satang) | Envy becomes admiration (a: Serapi leaves, b: hands joined) |
+| 6 | The King descends | "But I can see now." (a: the light sees, b: Dayang speaks) | Nothing was lost (a: relit, b: Kuching) |
+
+Clip scripts: `../prompts/30s/part1_30s.md` to `part6_30s.md`. Each file ends with what was cut from the 40 s version.
+
+## 8b. The 24-clip map (40 s version)
 
 | Part | Clip 1 (0–10 s) | Clip 2 (10–20 s) | Clip 3 (20–30 s) | Clip 4 (30–40 s) |
 |---|---|---|---|---|
