@@ -22,7 +22,7 @@ Dialogue: 0,0:00:00.00,0:00:01.50,Hook,,0,0,0,,{\pos(360,470)\fs120\bord7\shad0\
 Dialogue: 1,0:00:00.00,0:00:01.50,Hook,,0,0,0,,{\pos(360,470)\fs120\bord5\shad3\c&H38C8F5&\3c&H101010&}LIGHT
 Dialogue: 1,0:00:00.00,0:00:01.50,Sub,,0,0,0,,{\pos(360,552)\fs34}BUT REMEMBERS {\c&H38C8F5&}NOTHING{\c&HFFFFFF&}...
 Dialogue: 0,0:00:00.00,0:00:01.50,Title,,0,0,0,,{\pos(360,960)}ENLUMIN
-Dialogue: 0,0:00:00.00,0:00:01.50,Sub,,0,0,0,,{\pos(360,1050)}PART 2  ·  THE LIGHT IS BORN
+Dialogue: 0,0:00:00.00,0:00:01.50,Sub,,0,0,0,,{\pos(360,1050)}PART 2
 Dialogue: 0,0:00:21.90,0:00:29.70,Law,,0,0,0,,{\pos(360,850)\fad(300,250)}{\c&H38C8F5&}1{\c&HFFFFFF&}  Energy is never created.
 Dialogue: 0,0:00:24.10,0:00:29.70,Law,,0,0,0,,{\pos(360,915)\fad(300,250)}{\c&H38C8F5&}2{\c&HFFFFFF&}  Energy is never destroyed.
 Dialogue: 0,0:00:26.30,0:00:29.70,Law,,0,0,0,,{\pos(360,980)\fad(300,250)}{\c&H38C8F5&}3{\c&HFFFFFF&}  It only changes form.
