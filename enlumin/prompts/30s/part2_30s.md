@@ -38,7 +38,7 @@ Two Sarawak Malay princess sisters sit on a black rock by the sea. Santubong: ta
 - **Santubong:** *"Father's Mandate."*
 - **Both sisters:** *"You can only choose what it becomes."*
 - **Sejinjang:** *"She doesn't remember Father. She brought him back."*
-- **On-screen text:** ENERGY IS NEVER CREATED OR DESTROYED
+- **On-screen text, one line at a time:** 1 Energy is never created. · 2 Energy is never destroyed. · 3 It only changes form. · Even matter is energy: E = mc² (Einstein). Then the end card. (Ready-made file: `../../production/edit/part2_energy_text.ass`.)
 - **Sound:** a deep gong, a choir swelling, then kompang drums and laughter.
 
 ## Clip 3 (24–34 s): The warning
